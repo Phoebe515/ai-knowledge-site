@@ -9,18 +9,48 @@ description: 追踪AI领域最新动态，了解前沿技术与行业趋势
 
 <div style="margin: 20px 0; padding: 12px 16px; background: #fff3e0; border-radius: 8px; font-size: 13px; color: #f57c00; display: inline-flex; align-items: center; gap: 8px;">
   <span>⏰</span>
-  <span>每日早7点自动更新 | 最近更新：2026年11月28日 07:00</span>
+  <span>每日早7点自动更新 | 最近更新：2026年11月29日 07:00</span>
 </div>
 
 ---
 
-## 2026年11月28
+## 2026年11月29
+
+### Anthropic denies that Claude is ‘trained to sabotage work’
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
+
+Anthropic否认Claude被训练来破坏工作，TechCrunch报道。
+
+**来源：** [TechCrunch](https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/)
+
+---
+
+### OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
+
+OpenAI对苹果提起反诉，指控其“非法施压供应商”。
+
+**来源：** [TechCrunch](https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/)
+
+---
+
+### Sakana AI’s CEO says its homegrown models are about more than Japan’s national security
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
+
+Sakana AI CEO表示，其自主研发的模型旨在超越日本国家安全，具有更广泛的应用前景。
+
+**来源：** [TechCrunch](https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/)
+
+---
 
 ### Nvidia hits pause on chip shipments to Southeast Asia
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-Nvidia暂停向东南亚地区运送芯片，具体原因及影响尚待进一步了解。
+Nvidia暂停向东南亚出货芯片，具体原因未知。
 
 **来源：** [TechCrunch](https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/)
 
@@ -30,69 +60,39 @@ Nvidia暂停向东南亚地区运送芯片，具体原因及影响尚待进一�
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-《侠盗猎车手VI》证明效率并非美德，TechCrunch报道该游戏因效率问题备受争议。
+《侠盗猎车手VI》证明效率并非美德，TechCrunch报道，游戏开发中过度追求效率导致游戏体验受损。
 
 **来源：** [TechCrunch](https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/)
 
 ---
 
-### S&P considers Nvidia credit downgrade over governance and ‘key man’ risks
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
-
-标普考虑下调英伟达信用评级，因治理和关键人物风险。
-
-**来源：** [TechCrunch](https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/)
-
----
-
-### OpenAI says heavy ChatGPT users may hit limits sooner as it merges Chat and Work
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
-
-OpenAI宣布，随着Chat和Work合并，ChatGPT的重度用户可能更早触及使用限制。
-
-**来源：** [TechCrunch](https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/)
-
----
-
-### Jensen Huang broke Nvidia’s code of conduct, and his employees may not forget it
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
-
-Nvidia创始人黄仁勋违反公司行为准则，或影响员工记忆。TechCrunch报道。
-
-**来源：** [TechCrunch](https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/)
-
----
-
-### 技术没有按时改变世界，但有些事正在发生｜与 Werner 聊 2027 技术趋势的一小时
+### Qwik 2.0 RC：替换 HTML 注释标记，实现更快的响应速度和无序流式传输
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
 
-2027年，技术变革虽未如期而至，但行业趋势悄然兴起。InfoQ与Werner探讨2027技术趋势，揭示技术发展的新动向。
+Qwik 2.0 RC版本发布，替换HTML注释标记，提升响应速度，支持无序流式传输。
 
-**来源：** [InfoQ](https://www.infoq.cn/article/FBXHYmfe2kQm7gTAu4yK)
-
----
-
-### 十年：谷歌更新 SRE 著作，拥抱 AI 时代
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
-
-谷歌更新SRE著作，融入AI新理念，引领运维领域迈向智能化。
-
-**来源：** [InfoQ](https://www.infoq.cn/article/vD2gdB9ER7QgjD0W5wds)
+**来源：** [InfoQ](https://www.infoq.cn/article/WoDauuU0C7iFk5XyWtsK)
 
 ---
 
-### 华映资本董事总经理李岩已确认出席 AICon北京，分享AI 落地中值得持续积累的能力
+### Datadog 将生产环境实验能力引入 AI 智能体可观测性
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
 
-华映资本李岩将出席AICon北京，分享AI落地所需持续积累的能力。
+Datadog推出AI智能体可观测性，引入生产环境实验能力，助力企业优化AI应用。
 
-**来源：** [InfoQ](https://www.infoq.cn/article/SfAOlgtjHYikEQUKrRVT)
+**来源：** [InfoQ](https://www.infoq.cn/article/xKUCY2MvJKSaJ4SkXkG7)
+
+---
+
+### 如何构建并实践生产级 SRE Agent？｜AICon北京
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
+
+在AICon北京，专家探讨构建并实践生产级SRE Agent，分享优化系统运维与保障的实践经验。
+
+**来源：** [InfoQ](https://www.infoq.cn/article/0vENa5PmrC00iIImGgI6)
 
 ---
 
