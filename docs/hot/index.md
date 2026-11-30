@@ -9,12 +9,42 @@ description: 追踪AI领域最新动态，了解前沿技术与行业趋势
 
 <div style="margin: 20px 0; padding: 12px 16px; background: #fff3e0; border-radius: 8px; font-size: 13px; color: #f57c00; display: inline-flex; align-items: center; gap: 8px;">
   <span>⏰</span>
-  <span>每日早7点自动更新 | 最近更新：2026年11月29日 07:00</span>
+  <span>每日早7点自动更新 | 最近更新：2026年11月30日 07:00</span>
 </div>
 
 ---
 
-## 2026年11月29
+## 2026年11月30
+
+### From smart contact lenses to smart bandages, tech is getting closer to the human body
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
+
+科技与人体距离缩短，智能隐形眼镜和智能绷带等创新产品涌现。
+
+**来源：** [TechCrunch](https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/)
+
+---
+
+### Whatever you do with AI, don’t use it to secretly record your dates
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
+
+TechCrunch警告：使用AI时勿将其用于秘密录音约会对象。
+
+**来源：** [TechCrunch](https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/)
+
+---
+
+### Rocket, an Indian rival to Lovable and Replit, is shutting down
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
+
+印度编程平台Rocket宣布关闭，竞争对手Lovable和Replit将继续运营。
+
+**来源：** [TechCrunch](https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/)
+
+---
 
 ### Anthropic denies that Claude is ‘trained to sabotage work’
 
@@ -30,69 +60,39 @@ Anthropic否认Claude被训练来破坏工作，TechCrunch报道。
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-OpenAI对苹果提起反诉，指控其“非法施压供应商”。
+OpenAI对苹果提出反诉，指控其“非法施压供应商”。
 
 **来源：** [TechCrunch](https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/)
 
 ---
 
-### Sakana AI’s CEO says its homegrown models are about more than Japan’s national security
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
-
-Sakana AI CEO表示，其自主研发的模型旨在超越日本国家安全，具有更广泛的应用前景。
-
-**来源：** [TechCrunch](https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/)
-
----
-
-### Nvidia hits pause on chip shipments to Southeast Asia
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
-
-Nvidia暂停向东南亚出货芯片，具体原因未知。
-
-**来源：** [TechCrunch](https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/)
-
----
-
-### Grand Theft Auto VI proves why efficiency isn’t a virtue
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
-
-《侠盗猎车手VI》证明效率并非美德，TechCrunch报道，游戏开发中过度追求效率导致游戏体验受损。
-
-**来源：** [TechCrunch](https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/)
-
----
-
-### Qwik 2.0 RC：替换 HTML 注释标记，实现更快的响应速度和无序流式传输
+### Shopify 推出 Remote Dev，协调 AI 驱动的移动应用开发
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
 
-Qwik 2.0 RC版本发布，替换HTML注释标记，提升响应速度，支持无序流式传输。
+Shopify推出Remote Dev，利用AI技术协调移动应用开发，旨在提升开发效率。
 
-**来源：** [InfoQ](https://www.infoq.cn/article/WoDauuU0C7iFk5XyWtsK)
-
----
-
-### Datadog 将生产环境实验能力引入 AI 智能体可观测性
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
-
-Datadog推出AI智能体可观测性，引入生产环境实验能力，助力企业优化AI应用。
-
-**来源：** [InfoQ](https://www.infoq.cn/article/xKUCY2MvJKSaJ4SkXkG7)
+**来源：** [InfoQ](https://www.infoq.cn/article/p1T4GMO9EiC6Lz1AKswu)
 
 ---
 
-### 如何构建并实践生产级 SRE Agent？｜AICon北京
+### Arm NSS 助力《无限暖暖》3.0 版本，开启更绚丽生动的移动游戏体验
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
 
-在AICon北京，专家探讨构建并实践生产级SRE Agent，分享优化系统运维与保障的实践经验。
+Arm NSS技术助力《无限暖暖》3.0版本，优化图形渲染，提升移动游戏画面表现，为玩家带来更绚丽的游戏体验。
 
-**来源：** [InfoQ](https://www.infoq.cn/article/0vENa5PmrC00iIImGgI6)
+**来源：** [InfoQ](https://www.infoq.cn/article/mUVdzXxz31yQeu027alx)
+
+---
+
+### 从微服务到智能体：分布式系统的下一次演进
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
+
+分布式系统发展至微服务阶段，将迈向智能体，实现更高级别的系统自治与智能化。
+
+**来源：** [InfoQ](https://www.infoq.cn/article/et5NTZgD7ZSiBz6p3I59)
 
 ---
 
