@@ -9,90 +9,90 @@ description: 追踪AI领域最新动态，了解前沿技术与行业趋势
 
 <div style="margin: 20px 0; padding: 12px 16px; background: #fff3e0; border-radius: 8px; font-size: 13px; color: #f57c00; display: inline-flex; align-items: center; gap: 8px;">
   <span>⏰</span>
-  <span>每日早7点自动更新 | 最近更新：2026年11月30日 07:00</span>
+  <span>每日早7点自动更新 | 最近更新：2026年12月01日 07:00</span>
 </div>
 
 ---
 
-## 2026年11月30
+## 2026年12月01
 
-### From smart contact lenses to smart bandages, tech is getting closer to the human body
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
-
-科技与人体距离缩短，智能隐形眼镜和智能绷带等创新产品涌现。
-
-**来源：** [TechCrunch](https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/)
-
----
-
-### Whatever you do with AI, don’t use it to secretly record your dates
+### India leads Soket’s $27M round after VCs balked at its AI model ambitions
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-TechCrunch警告：使用AI时勿将其用于秘密录音约会对象。
+印度领投Soket 2700万美元融资，人工智能模型野心获认可，此前VC曾对此持保留态度。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/)
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/)
 
 ---
 
-### Rocket, an Indian rival to Lovable and Replit, is shutting down
+### AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-印度编程平台Rocket宣布关闭，竞争对手Lovable和Replit将继续运营。
+AI滚轮初创公司Aries Global获得5000万美元非稀释性融资，由General Catalyst领投。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/)
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/)
 
 ---
 
-### Anthropic denies that Claude is ‘trained to sabotage work’
+### OpenAI echoes Anthropic’s call to pace AI, minus the details
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-Anthropic否认Claude被训练来破坏工作，TechCrunch报道。
+OpenAI响应Anthropic呼吁放缓AI发展，但未提供具体细节。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/)
+**来源：** [TechCrunch](https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/)
 
 ---
 
-### OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’
+### OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-OpenAI对苹果提出反诉，指控其“非法施压供应商”。
+OpenAI最新模型破解历史谜团，引发对未来科技发展的担忧。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/)
+**来源：** [TechCrunch](https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/)
 
 ---
 
-### Shopify 推出 Remote Dev，协调 AI 驱动的移动应用开发
+### New AI-driven chemistry discovery points the way to ‘alien science’
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
+
+新AI驱动的化学发现，为探索“外星科学”提供方向。
+
+**来源：** [TechCrunch](https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/)
+
+---
+
+### AI 产品上线后，第一批用户从哪里来？
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
 
-Shopify推出Remote Dev，利用AI技术协调移动应用开发，旨在提升开发效率。
+AI产品上线初期，吸引第一批用户的关键在于精准定位目标用户群体，通过市场调研和精准营销策略，实现用户的有效获取。
 
-**来源：** [InfoQ](https://www.infoq.cn/article/p1T4GMO9EiC6Lz1AKswu)
-
----
-
-### Arm NSS 助力《无限暖暖》3.0 版本，开启更绚丽生动的移动游戏体验
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
-
-Arm NSS技术助力《无限暖暖》3.0版本，优化图形渲染，提升移动游戏画面表现，为玩家带来更绚丽的游戏体验。
-
-**来源：** [InfoQ](https://www.infoq.cn/article/mUVdzXxz31yQeu027alx)
+**来源：** [InfoQ](https://www.infoq.cn/article/WEkGQwA9cG6yDsah7AIC)
 
 ---
 
-### 从微服务到智能体：分布式系统的下一次演进
+### 万人奔赴大会的台前幕后 ｜极客邦开放日
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
 
-分布式系统发展至微服务阶段，将迈向智能体，实现更高级别的系统自治与智能化。
+极客邦开放日吸引万人参会，揭秘大会台前幕后精彩瞬间。
 
-**来源：** [InfoQ](https://www.infoq.cn/article/et5NTZgD7ZSiBz6p3I59)
+**来源：** [InfoQ](https://www.infoq.cn/video/GfBmsU5Kv50Qv16b9BDx)
+
+---
+
+### 中能拾贝刘勇：工业 AI 进入生产现场，知识工程要补上什么？
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
+
+中能拾贝刘勇在InfoQ发表观点，强调工业AI进入生产现场需重视知识工程，关注知识获取、管理和应用。
+
+**来源：** [InfoQ](https://www.infoq.cn/article/gQQWDPeW6fLWds9YVzhx)
 
 ---
 
