@@ -9,40 +9,40 @@ description: 盘点全网最新数据方向AI应用热点，涵盖数据分析�
 
 <div style="margin: 20px 0; padding: 12px 16px; background: #e3f2fd; border-radius: 8px; font-size: 13px; color: #1976d2; display: inline-flex; align-items: center; gap: 8px;">
   <span>⏰</span>
-  <span>每日更新两次（早9点、下午14点）| 最近更新：2026年12月01日 14:00</span>
+  <span>每日更新两次（早9点、下午14点）| 最近更新：2026年12月02日 09:00</span>
 </div>
 
 ---
 
-## 2026年12月01
+## 2026年12月02
 
-### FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome
+### Bolt moves in as Bird pulls scooters from dozens of cities
 
 <span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-食品科技公司FoodMarble获890万美元融资，将利用呼吸测试和AI解码肠道菌群，助力精准营养。
+共享出行平台Bird从多个城市撤回滑板车，Bolt填补市场空白，利用数据AI技术提升用户体验。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/)
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/01/bolt-moves-in-as-bird-pulls-scooters-from-dozens-of-cities/)
 
 ---
 
-### Colossal Biosciences unveils two new dire wolf cubs as part of its de-extinction project
+### SpaceX is planning to launch $19 billion of chips into space every year
 
 <span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-美国Colossal Biosciences展示两款新克隆狼崽，推动数据AI在生物复育领域应用。
+SpaceX计划每年发射价值190亿美元的芯片进入太空，以支持数据AI领域的发展。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/01/colossal-biosciences-unveils-two-new-dire-wolf-cubs-as-part-of-its-de-extinction-project/)
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/)
 
 ---
 
-### India leads Soket’s $27M round after VCs balked at its AI model ambitions
+### Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder
 
 <span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-印度公司Soket完成27百万美元融资，尽管风险投资家对其实力AI模型抱有疑虑。
+破产的Character.AI计划以1000万美元的价格将用户数据出售给匿名买家，引发数据AI领域关注。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/)
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/)
 
 ---
 
@@ -50,7 +50,7 @@ description: 盘点全网最新数据方向AI应用热点，涵盖数据分析�
 
 <span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
 
-腾讯云数据库DBTalk探讨AI应用数据库架构与工程实践，聚焦数据AI技术在数据库领域的应用与挑战。
+腾讯云数据库DBTalk探讨AI应用背后的数据库架构与工程实践，聚焦数据管理和智能应用。
 
 **来源：** [InfoQ](https://www.infoq.cn/video/xrgF41ELEU6HJ4EtRko8)
 
