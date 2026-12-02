@@ -9,90 +9,90 @@ description: 追踪AI领域最新动态，了解前沿技术与行业趋势
 
 <div style="margin: 20px 0; padding: 12px 16px; background: #fff3e0; border-radius: 8px; font-size: 13px; color: #f57c00; display: inline-flex; align-items: center; gap: 8px;">
   <span>⏰</span>
-  <span>每日早7点自动更新 | 最近更新：2026年12月01日 07:00</span>
+  <span>每日早7点自动更新 | 最近更新：2026年12月02日 07:00</span>
 </div>
 
 ---
 
-## 2026年12月01
+## 2026年12月02
 
-### India leads Soket’s $27M round after VCs balked at its AI model ambitions
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
-
-印度领投Soket 2700万美元融资，人工智能模型野心获认可，此前VC曾对此持保留态度。
-
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/)
-
----
-
-### AI rollup startup Aries Global lands $500M in non-dilutive funding from General Catalyst
+### AI software factories still need human help, says Sonar CEO Tariq Shaukat
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-AI滚轮初创公司Aries Global获得5000万美元非稀释性融资，由General Catalyst领投。
+Sonar CEO Tariq Shaukat指出，AI软件工厂仍需人类辅助。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/01/ai-rollup-startup-aries-global-lands-500m-in-non-dilutive-funding-from-general-catalyst/)
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/)
 
 ---
 
-### OpenAI echoes Anthropic’s call to pace AI, minus the details
+### Nvidia CEO Jensen Huang’s hearing in a word: Yikes
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-OpenAI响应Anthropic呼吁放缓AI发展，但未提供具体细节。
+Nvidia CEO黄仁勋听证会令人紧张，TechCrunch形容为“Yikes”。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/)
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/)
 
 ---
 
-### OpenAI’s latest model cracked a  historical mystery. That’s a warning for the future.
+### Instagram cracks down on undisclosed realistic AI-generated content
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-OpenAI最新模型破解历史谜团，引发对未来科技发展的担忧。
+Instagram加强打击未披露的AI生成内容，以维护平台真实性。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/)
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/)
 
 ---
 
-### New AI-driven chemistry discovery points the way to ‘alien science’
+### OpenAI rolls out Dots agent to ChatGPT Plus
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-新AI驱动的化学发现，为探索“外星科学”提供方向。
+OpenAI将Dots代理应用于ChatGPT Plus，扩展其功能，提升用户体验。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/)
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/)
 
 ---
 
-### AI 产品上线后，第一批用户从哪里来？
+### AWS is making Anthropic Claude available on-premises for the first time
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
+
+亚马逊云科技首次将Anthropic Claude模型引入本地部署，为用户提供更灵活的AI服务。
+
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/)
+
+---
+
+### PICO Space Pro 让我相信，MR 设备终于等到了一个好时代
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
 
-AI产品上线初期，吸引第一批用户的关键在于精准定位目标用户群体，通过市场调研和精准营销策略，实现用户的有效获取。
+PICO Space Pro发布，标志着MR设备迎来新时代，有望推动行业快速发展。
 
-**来源：** [InfoQ](https://www.infoq.cn/article/WEkGQwA9cG6yDsah7AIC)
-
----
-
-### 万人奔赴大会的台前幕后 ｜极客邦开放日
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
-
-极客邦开放日吸引万人参会，揭秘大会台前幕后精彩瞬间。
-
-**来源：** [InfoQ](https://www.infoq.cn/video/GfBmsU5Kv50Qv16b9BDx)
+**来源：** [InfoQ](https://www.infoq.cn/article/lNHez5vSzc08P5Nu9NwL)
 
 ---
 
-### 中能拾贝刘勇：工业 AI 进入生产现场，知识工程要补上什么？
+### Quick BI 数据分析智能体的可靠工程实践
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
 
-中能拾贝刘勇在InfoQ发表观点，强调工业AI进入生产现场需重视知识工程，关注知识获取、管理和应用。
+Quick BI数据分析智能体推出可靠工程实践，提升数据处理与分析效率，助力企业实现智能化转型。
 
-**来源：** [InfoQ](https://www.infoq.cn/article/gQQWDPeW6fLWds9YVzhx)
+**来源：** [InfoQ](https://www.infoq.cn/article/aQa7Yav6GZICg5KhihtW)
+
+---
+
+### 云计算的客户，正在从人变成 Agent
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
+
+云计算客户角色转变，从人向Agent演进，提升服务效率和智能化水平。
+
+**来源：** [InfoQ](https://www.infoq.cn/article/mvJSvvFuH4gGI9h3AZCh)
 
 ---
 
