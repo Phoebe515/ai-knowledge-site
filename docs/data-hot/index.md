@@ -9,50 +9,40 @@ description: 盘点全网最新数据方向AI应用热点，涵盖数据分析�
 
 <div style="margin: 20px 0; padding: 12px 16px; background: #e3f2fd; border-radius: 8px; font-size: 13px; color: #1976d2; display: inline-flex; align-items: center; gap: 8px;">
   <span>⏰</span>
-  <span>每日更新两次（早9点、下午14点）| 最近更新：2026年12月02日 09:00</span>
+  <span>每日更新两次（早9点、下午14点）| 最近更新：2026年12月02日 14:00</span>
 </div>
 
 ---
 
 ## 2026年12月02
 
-### Bolt moves in as Bird pulls scooters from dozens of cities
+### Android’s new voice broadcasting feature could make noisy places more accessible
 
 <span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-共享出行平台Bird从多个城市撤回滑板车，Bolt填补市场空白，利用数据AI技术提升用户体验。
+Android新语音广播功能或使嘈杂场所更易接入，利用数据AI技术提升语音识别准确度，改善用户体验。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/01/bolt-moves-in-as-bird-pulls-scooters-from-dozens-of-cities/)
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/02/androids-new-voice-broadcasting-feature-could-make-noisy-places-more-accessible/)
 
 ---
 
-### SpaceX is planning to launch $19 billion of chips into space every year
+### Uber rival Bolt to acquire Bird and Spin assets in North American expansion
 
 <span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-SpaceX计划每年发射价值190亿美元的芯片进入太空，以支持数据AI领域的发展。
+Bolt计划收购Bird和Spin资产，拓展北美市场。此举将加强其数据AI分析能力，提升共享出行服务。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/)
-
----
-
-### Once worth over $1B, bankrupt Character.AI is poised to sell user data for $10M to an anonymous bidder
-
-<span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
-
-破产的Character.AI计划以1000万美元的价格将用户数据出售给匿名买家，引发数据AI领域关注。
-
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/)
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/02/uber-rival-bolt-to-acquire-bird-and-spin-assets-in-north-america-expansion/)
 
 ---
 
-### AI 应用背后的数据库架构与工程实践 | 腾讯云数据库 DBTalk
+### Quick BI 数据分析智能体的可靠工程实践
 
 <span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
 
-腾讯云数据库DBTalk探讨AI应用背后的数据库架构与工程实践，聚焦数据管理和智能应用。
+Quick BI 数据分析智能体通过可靠工程实践，提升数据AI应用稳定性与效率。
 
-**来源：** [InfoQ](https://www.infoq.cn/video/xrgF41ELEU6HJ4EtRko8)
+**来源：** [InfoQ](https://www.infoq.cn/article/aQa7Yav6GZICg5KhihtW)
 
 ---
 
