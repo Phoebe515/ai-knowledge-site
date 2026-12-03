@@ -9,90 +9,90 @@ description: 追踪AI领域最新动态，了解前沿技术与行业趋势
 
 <div style="margin: 20px 0; padding: 12px 16px; background: #fff3e0; border-radius: 8px; font-size: 13px; color: #f57c00; display: inline-flex; align-items: center; gap: 8px;">
   <span>⏰</span>
-  <span>每日早7点自动更新 | 最近更新：2026年12月02日 07:00</span>
+  <span>每日早7点自动更新 | 最近更新：2026年12月03日 07:00</span>
 </div>
 
 ---
 
-## 2026年12月02
+## 2026年12月03
 
-### AI software factories still need human help, says Sonar CEO Tariq Shaukat
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
-
-Sonar CEO Tariq Shaukat指出，AI软件工厂仍需人类辅助。
-
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/02/ai-software-factories-still-need-human-help-says-sonar-ceo-tariq-shaukat/)
-
----
-
-### Nvidia CEO Jensen Huang’s hearing in a word: Yikes
+### The most important indicator in AI hasn’t turned red yet
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-Nvidia CEO黄仁勋听证会令人紧张，TechCrunch形容为“Yikes”。
+AI领域关键指标尚未发出红色警报，TechCrunch报道显示，行业整体发展稳健。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/)
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/)
 
 ---
 
-### Instagram cracks down on undisclosed realistic AI-generated content
+### Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-Instagram加强打击未披露的AI生成内容，以维护平台真实性。
+Nvidia CEO黄仁勋将芯片短缺归咎于供应链“泄露”，指责芯片走私现象。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/)
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/)
 
 ---
 
-### OpenAI rolls out Dots agent to ChatGPT Plus
+### ‘The board did not ask me to leave,’ Jensen Huang says
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-OpenAI将Dots代理应用于ChatGPT Plus，扩展其功能，提升用户体验。
+NVIDIA创始人黄仁勋表示，董事会并未要求他离职。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus/)
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/)
 
 ---
 
-### AWS is making Anthropic Claude available on-premises for the first time
+### Huang explains why Nvidia banned Megaspeed in June 2025
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-亚马逊云科技首次将Anthropic Claude模型引入本地部署，为用户提供更灵活的AI服务。
+黄仁勋解释了Nvidia于2025年6月禁止Megaspeed的原因。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/)
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/)
 
 ---
 
-### PICO Space Pro 让我相信，MR 设备终于等到了一个好时代
+### Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
+
+Aikido估值增至40亿美元，成欧洲最值钱网络安全初创公司。
+
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/)
+
+---
+
+### 多智能体系统如何规模落地企业生产？拆解 openJiuwen 高可用多副本架构演进
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
 
-PICO Space Pro发布，标志着MR设备迎来新时代，有望推动行业快速发展。
+本文拆解openJiuwen高可用多副本架构，探讨多智能体系统在企业生产中的规模落地策略。
 
-**来源：** [InfoQ](https://www.infoq.cn/article/lNHez5vSzc08P5Nu9NwL)
-
----
-
-### Quick BI 数据分析智能体的可靠工程实践
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
-
-Quick BI数据分析智能体推出可靠工程实践，提升数据处理与分析效率，助力企业实现智能化转型。
-
-**来源：** [InfoQ](https://www.infoq.cn/article/aQa7Yav6GZICg5KhihtW)
+**来源：** [InfoQ](https://www.infoq.cn/article/h6bhTudo7gSSKDCXsqzA)
 
 ---
 
-### 云计算的客户，正在从人变成 Agent
+### 企业 AI 的下一场硬仗，在数据层
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
 
-云计算客户角色转变，从人向Agent演进，提升服务效率和智能化水平。
+企业AI发展面临数据层挑战，需强化数据处理能力以突破瓶颈。
 
-**来源：** [InfoQ](https://www.infoq.cn/article/mvJSvvFuH4gGI9h3AZCh)
+**来源：** [InfoQ](https://www.infoq.cn/article/48uOux7Pw8YGiXpbBMMl)
+
+---
+
+### Agent 能不能真正用到机器人上？杭擎智能探索总结
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
+
+杭擎智能探讨Agent在机器人应用中的可行性，总结研究进展。
+
+**来源：** [InfoQ](https://www.infoq.cn/article/gR8h8g0pDgycSMZLE4MJ)
 
 ---
 
