@@ -9,20 +9,70 @@ description: 盘点全网最新数据方向AI应用热点，涵盖数据分析�
 
 <div style="margin: 20px 0; padding: 12px 16px; background: #e3f2fd; border-radius: 8px; font-size: 13px; color: #1976d2; display: inline-flex; align-items: center; gap: 8px;">
   <span>⏰</span>
-  <span>每日更新两次（早9点、下午14点）| 最近更新：2026年12月04日 09:00</span>
+  <span>每日更新两次（早9点、下午14点）| 最近更新：2026年12月04日 14:00</span>
 </div>
 
 ---
 
 ## 2026年12月04
 
+### Data centers and startups face big changes with new permitting bill
+
+<span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
+
+新许可法案将导致数据中心和初创企业面临重大变化，数据AI行业受到影响。
+
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/)
+
+---
+
+### The biggest obstacle to runaway AI is paying for compute
+
+<span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
+
+支付计算成本是阻止AI失控的最大障碍。
+
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/)
+
+---
+
 ### Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate
 
 <span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-Nvidia CEO黄仁勋在参议院信誉受损，其关于数据AI技术的表述受到质疑。
+Nvidia CEO 黄仁勋在参议院 credibility受损，就数据AI领域相关问题遭质询。
 
 **来源：** [TechCrunch](https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/)
+
+---
+
+### 数据治理、AI Agent、系统安全如何协同演进？观测未来大会给出新答案
+
+<span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
+
+观测未来大会探讨数据治理、AI Agent与系统安全协同演进，揭示数据AI领域新趋势。
+
+**来源：** [InfoQ](https://www.infoq.cn/article/Quvj2kgAkqTjD2ysWeAm)
+
+---
+
+### Here’s how AI is hijacking the drug industry from the inside
+
+<span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 MIT Tech Review</span>
+
+人工智能正在内部劫持药物行业，通过分析大量数据，加速药物研发和生产过程，提高效率。
+
+**来源：** [MIT Tech Review](https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/)
+
+---
+
+### Air-breathing engines are in a race for the lowest Earth orbits
+
+<span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 MIT Tech Review</span>
+
+MIT Tech Review报道，空中呼吸发动机竞相争夺最低地球轨道，数据AI技术助力优化性能与成本。
+
+**来源：** [MIT Tech Review](https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/)
 
 ---
 
