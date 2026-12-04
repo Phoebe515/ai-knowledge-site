@@ -9,18 +9,38 @@ description: 追踪AI领域最新动态，了解前沿技术与行业趋势
 
 <div style="margin: 20px 0; padding: 12px 16px; background: #fff3e0; border-radius: 8px; font-size: 13px; color: #f57c00; display: inline-flex; align-items: center; gap: 8px;">
   <span>⏰</span>
-  <span>每日早7点自动更新 | 最近更新：2026年12月03日 07:00</span>
+  <span>每日早7点自动更新 | 最近更新：2026年12月04日 07:00</span>
 </div>
 
 ---
 
-## 2026年12月03
+## 2026年12月04
+
+### Jensen Huang lied to Congress and should be prosecuted, Warren says
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
+
+美国议员Warren指控NVIDIA CEO黄仁勋向国会撒谎，应受起诉。
+
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/)
+
+---
+
+### Vibe-coding startups look to advertising for growth, but spam risks loom
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
+
+Vibe-coding初创企业寻求广告增长，但面临垃圾信息风险。
+
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/)
+
+---
 
 ### The most important indicator in AI hasn’t turned red yet
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-AI领域关键指标尚未发出红色警报，TechCrunch报道显示，行业整体发展稳健。
+AI领域关键指标尚未出现红灯，表明当前AI发展仍保持稳定。
 
 **来源：** [TechCrunch](https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/)
 
@@ -30,7 +50,7 @@ AI领域关键指标尚未发出红色警报，TechCrunch报道显示，行业�
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-Nvidia CEO黄仁勋将芯片短缺归咎于供应链“泄露”，指责芯片走私现象。
+Nvidia CEO黄仁勋将芯片走私归咎于供应链“泄露”。
 
 **来源：** [TechCrunch](https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/)
 
@@ -40,29 +60,9 @@ Nvidia CEO黄仁勋将芯片短缺归咎于供应链“泄露”，指责芯片�
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-NVIDIA创始人黄仁勋表示，董事会并未要求他离职。
+NVIDIA创始人黄仁勋在TechCrunch表示，董事会没有要求他离职。
 
 **来源：** [TechCrunch](https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/)
-
----
-
-### Huang explains why Nvidia banned Megaspeed in June 2025
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
-
-黄仁勋解释了Nvidia于2025年6月禁止Megaspeed的原因。
-
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/)
-
----
-
-### Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
-
-Aikido估值增至40亿美元，成欧洲最值钱网络安全初创公司。
-
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/)
 
 ---
 
@@ -80,7 +80,7 @@ Aikido估值增至40亿美元，成欧洲最值钱网络安全初创公司。
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
 
-企业AI发展面临数据层挑战，需强化数据处理能力以突破瓶颈。
+企业AI发展面临数据层挑战，需加强数据处理能力以提升AI应用效果。
 
 **来源：** [InfoQ](https://www.infoq.cn/article/48uOux7Pw8YGiXpbBMMl)
 
@@ -90,7 +90,7 @@ Aikido估值增至40亿美元，成欧洲最值钱网络安全初创公司。
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
 
-杭擎智能探讨Agent在机器人应用中的可行性，总结研究进展。
+杭擎智能探讨Agent在机器人应用中的可行性，总结研究成果，为智能机器人发展提供新思路。
 
 **来源：** [InfoQ](https://www.infoq.cn/article/gR8h8g0pDgycSMZLE4MJ)
 
