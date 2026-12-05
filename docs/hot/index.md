@@ -9,90 +9,90 @@ description: 追踪AI领域最新动态，了解前沿技术与行业趋势
 
 <div style="margin: 20px 0; padding: 12px 16px; background: #fff3e0; border-radius: 8px; font-size: 13px; color: #f57c00; display: inline-flex; align-items: center; gap: 8px;">
   <span>⏰</span>
-  <span>每日早7点自动更新 | 最近更新：2026年12月04日 07:00</span>
+  <span>每日早7点自动更新 | 最近更新：2026年12月05日 07:00</span>
 </div>
 
 ---
 
-## 2026年12月04
+## 2026年12月05
 
-### Jensen Huang lied to Congress and should be prosecuted, Warren says
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
-
-美国议员Warren指控NVIDIA CEO黄仁勋向国会撒谎，应受起诉。
-
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/)
-
----
-
-### Vibe-coding startups look to advertising for growth, but spam risks loom
+### In new SEC filing, Nvidia faults its own bosses as Huang probe continues
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-Vibe-coding初创企业寻求广告增长，但面临垃圾信息风险。
+Nvidia在最新SEC文件中将自身问题归咎于高管，黄仁勋调查持续进行中。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/)
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/)
 
 ---
 
-### The most important indicator in AI hasn’t turned red yet
+### OpenAI’s annualized revenue reportedly hovers at $50B
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-AI领域关键指标尚未出现红灯，表明当前AI发展仍保持稳定。
+OpenAI年营收达500亿美元，据TechCrunch报道。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/)
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/)
 
 ---
 
-### Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling
+### TSMC adds $100B to Arizona factory because everyone is thirsty for chips
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-Nvidia CEO黄仁勋将芯片走私归咎于供应链“泄露”。
+台积电宣布在亚利桑那州工厂追加投资1000亿美元，因全球芯片需求激增。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/)
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/)
 
 ---
 
-### ‘The board did not ask me to leave,’ Jensen Huang says
+### OpenAI is restricting its independent evaluators, Apollo Research exec says
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-NVIDIA创始人黄仁勋在TechCrunch表示，董事会没有要求他离职。
+OpenAI限制独立评估员，Apollo Research高管透露。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/)
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/)
 
 ---
 
-### 多智能体系统如何规模落地企业生产？拆解 openJiuwen 高可用多副本架构演进
+### Jensen Huang’s testimony has made Nvidia’s mess a lot bigger
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
+
+黄仁勋的证词使英伟达的麻烦加剧。
+
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/)
+
+---
+
+### 再吹安全就不礼貌了：连Rust都没兜住，大厂抢卖AI修复生意
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
 
-本文拆解openJiuwen高可用多副本架构，探讨多智能体系统在企业生产中的规模落地策略。
+Rust安全漏洞引发关注，大厂纷纷抢卖AI修复服务，AI修复市场前景广阔。
 
-**来源：** [InfoQ](https://www.infoq.cn/article/h6bhTudo7gSSKDCXsqzA)
-
----
-
-### 企业 AI 的下一场硬仗，在数据层
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
-
-企业AI发展面临数据层挑战，需加强数据处理能力以提升AI应用效果。
-
-**来源：** [InfoQ](https://www.infoq.cn/article/48uOux7Pw8YGiXpbBMMl)
+**来源：** [InfoQ](https://www.infoq.cn/article/voNoklSOkqSvGuFmYDQq)
 
 ---
 
-### Agent 能不能真正用到机器人上？杭擎智能探索总结
+### 连评判 AI 的 AI 都不可靠！如何将“天生不确定”的大模型装进金融级生产系统？
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
 
-杭擎智能探讨Agent在机器人应用中的可行性，总结研究成果，为智能机器人发展提供新思路。
+AI评估AI的可靠性存疑，金融级系统面临将“不确定”大模型投入生产的挑战。
 
-**来源：** [InfoQ](https://www.infoq.cn/article/gR8h8g0pDgycSMZLE4MJ)
+**来源：** [InfoQ](https://www.infoq.cn/article/HJAvAfamzoHPhfUBc0sN)
+
+---
+
+### 电商广告模型的生成式演进与后训练实践｜AICon北京
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
+
+AICon北京探讨电商广告模型生成式演进与后训练实践，聚焦模型优化与效果提升。
+
+**来源：** [InfoQ](https://www.infoq.cn/article/KbBK5m4pi2umEDcbMzOm)
 
 ---
 
