@@ -9,18 +9,48 @@ description: 追踪AI领域最新动态，了解前沿技术与行业趋势
 
 <div style="margin: 20px 0; padding: 12px 16px; background: #fff3e0; border-radius: 8px; font-size: 13px; color: #f57c00; display: inline-flex; align-items: center; gap: 8px;">
   <span>⏰</span>
-  <span>每日早7点自动更新 | 最近更新：2026年12月05日 07:00</span>
+  <span>每日早7点自动更新 | 最近更新：2026年12月06日 07:00</span>
 </div>
 
 ---
 
-## 2026年12月05
+## 2026年12月06
+
+### OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
+
+OpenAI和Anthropic表示，最新发现的加密漏洞“不是即时威胁”。
+
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/)
+
+---
+
+### YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
+
+YouTube宣布将停止从订阅收入中扣除“完全AI”音乐作品的分成。
+
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/)
+
+---
+
+### Jensen Huang does not recall
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
+
+NVIDIA CEO 黄仁勋在TechCrunch采访中否认了某些回忆。
+
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/)
+
+---
 
 ### In new SEC filing, Nvidia faults its own bosses as Huang probe continues
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-Nvidia在最新SEC文件中将自身问题归咎于高管，黄仁勋调查持续进行中。
+Nvidia在最新SEC文件中指责公司高管，黄仁勋调查持续进行。
 
 **来源：** [TechCrunch](https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/)
 
@@ -30,69 +60,39 @@ Nvidia在最新SEC文件中将自身问题归咎于高管，黄仁勋调查持�
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-OpenAI年营收达500亿美元，据TechCrunch报道。
+OpenAI年度营收达500亿美元，据TechCrunch报道。
 
 **来源：** [TechCrunch](https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/)
 
 ---
 
-### TSMC adds $100B to Arizona factory because everyone is thirsty for chips
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
-
-台积电宣布在亚利桑那州工厂追加投资1000亿美元，因全球芯片需求激增。
-
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/)
-
----
-
-### OpenAI is restricting its independent evaluators, Apollo Research exec says
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
-
-OpenAI限制独立评估员，Apollo Research高管透露。
-
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/)
-
----
-
-### Jensen Huang’s testimony has made Nvidia’s mess a lot bigger
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
-
-黄仁勋的证词使英伟达的麻烦加剧。
-
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/)
-
----
-
-### 再吹安全就不礼貌了：连Rust都没兜住，大厂抢卖AI修复生意
+### DeepMind 推出 Gemini Robotics 2.5：打造更安全、更灵巧、学习速度更快的机器人
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
 
-Rust安全漏洞引发关注，大厂纷纷抢卖AI修复服务，AI修复市场前景广阔。
+DeepMind发布Gemini Robotics 2.5，提升机器人安全性、灵活性和学习速度。
 
-**来源：** [InfoQ](https://www.infoq.cn/article/voNoklSOkqSvGuFmYDQq)
-
----
-
-### 连评判 AI 的 AI 都不可靠！如何将“天生不确定”的大模型装进金融级生产系统？
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
-
-AI评估AI的可靠性存疑，金融级系统面临将“不确定”大模型投入生产的挑战。
-
-**来源：** [InfoQ](https://www.infoq.cn/article/HJAvAfamzoHPhfUBc0sN)
+**来源：** [InfoQ](https://www.infoq.cn/article/BDDoiabRmViHsqQMrfYD)
 
 ---
 
-### 电商广告模型的生成式演进与后训练实践｜AICon北京
+### Vercel 推出实验性看板，实现人类与代码智能体协同任务调度
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
 
-AICon北京探讨电商广告模型生成式演进与后训练实践，聚焦模型优化与效果提升。
+Vercel推出实验性看板，实现人类与代码智能体协同任务调度，提升开发效率。
 
-**来源：** [InfoQ](https://www.infoq.cn/article/KbBK5m4pi2umEDcbMzOm)
+**来源：** [InfoQ](https://www.infoq.cn/article/XmvfSmNkTp214EKmZA4g)
+
+---
+
+### 大模型后训练：AReno 训推一体架构设计｜AICon北京
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
+
+AReno训练推一体架构设计亮相AICon北京，聚焦大模型后训练效率提升。
+
+**来源：** [InfoQ](https://www.infoq.cn/article/P3Ua2QtTMwhiszcaGAva)
 
 ---
 
