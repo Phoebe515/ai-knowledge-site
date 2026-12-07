@@ -9,18 +9,38 @@ description: 盘点全网最新数据方向AI应用热点，涵盖数据分析�
 
 <div style="margin: 20px 0; padding: 12px 16px; background: #e3f2fd; border-radius: 8px; font-size: 13px; color: #1976d2; display: inline-flex; align-items: center; gap: 8px;">
   <span>⏰</span>
-  <span>每日更新两次（早9点、下午14点）| 最近更新：2026年12月07日 09:00</span>
+  <span>每日更新两次（早9点、下午14点）| 最近更新：2026年12月07日 14:00</span>
 </div>
 
 ---
 
 ## 2026年12月07
 
+### The plummeting price of bitcoin has put Trump Media in a difficult spot
+
+<span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
+
+比特币价格暴跌令特朗普媒体集团陷入困境，AI技术助力其应对挑战，寻求新的盈利模式。
+
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/)
+
+---
+
+### OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations
+
+<span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
+
+OpenAI试图驳回校园枪击案诉讼，但法官拒绝了其封存ChatGPT对话的请求。
+
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/)
+
+---
+
 ### SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing
 
 <span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-美国《SNL》节目讽刺黄仁勋参议院听证会“双党狂欢”，涉及数据AI等科技议题。
+美国《SNL》节目讽刺黄仁勋参议院听证会“双党派捧场”，涉及数据AI产业政策讨论。
 
 **来源：** [TechCrunch](https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/)
 
@@ -30,7 +50,7 @@ description: 盘点全网最新数据方向AI应用热点，涵盖数据分析�
 
 <span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-Motional CEO在TechCrunch Mobility上发表观点，探讨Zoox、AI在自动驾驶领域的应用，以及与现代汽车合作推进robotaxis规模化。
+Motional CEO讨论Zoox、AI在robotaxis中的应用，以及Hyundai在规模扩张中的角色。
 
 **来源：** [TechCrunch](https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/)
 
@@ -40,19 +60,9 @@ Motional CEO在TechCrunch Mobility上发表观点，探讨Zoox、AI在自动驾�
 
 <span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-OpenAI和Anthropic表示，新发现的加密漏洞“不是立即威胁”，但需持续关注数据安全。
+OpenAI和Anthropic表示，近期发现的加密学漏洞“非立即威胁”，数据AI领域需关注相关风险防范。
 
 **来源：** [TechCrunch](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/)
-
----
-
-### Jensen Huang’s testimony has made Nvidia’s mess a lot bigger
-
-<span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
-
-英伟达CEO黄仁勋的证词使公司数据AI问题加剧，TechCrunch报道。
-
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/)
 
 ---
 
@@ -60,7 +70,7 @@ OpenAI和Anthropic表示，新发现的加密漏洞“不是立即威胁”，�
 
 <span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
 
-物原科技TensorOrbit开启仿真新范式，通过模型推演物理世界，提升数据AI应用精度。
+物原科技TensorOrbit引领仿真新范式，通过模型推演物理世界，实现数据AI的深度融合，推动仿真技术革新。
 
 **来源：** [InfoQ](https://www.infoq.cn/article/ju8sOzNkWTcT4AKELt0c)
 
@@ -70,7 +80,7 @@ OpenAI和Anthropic表示，新发现的加密漏洞“不是立即威胁”，�
 
 <span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 MIT Tech Review</span>
 
-AI技术正从内部颠覆制药行业，通过数据分析和模拟加速新药研发。
+AI技术正从内部颠覆药物行业，通过数据分析优化药物研发流程，提高效率。
 
 **来源：** [MIT Tech Review](https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/)
 
@@ -80,7 +90,7 @@ AI技术正从内部颠覆制药行业，通过数据分析和模拟加速新药
 
 <span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 MIT Tech Review</span>
 
-MIT Tech Review报道称，新型呼吸空气发动机在最低地球轨道领域竞争激烈，AI技术助力优化发动机性能和降低成本。
+MIT Tech Review报道，航空呼吸引擎竞速低地球轨道，数据AI技术助力优化性能，推动航天发展。
 
 **来源：** [MIT Tech Review](https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/)
 
