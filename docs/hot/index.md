@@ -9,60 +9,80 @@ description: 追踪AI领域最新动态，了解前沿技术与行业趋势
 
 <div style="margin: 20px 0; padding: 12px 16px; background: #fff3e0; border-radius: 8px; font-size: 13px; color: #f57c00; display: inline-flex; align-items: center; gap: 8px;">
   <span>⏰</span>
-  <span>每日早7点自动更新 | 最近更新：2026年12月06日 07:00</span>
+  <span>每日早7点自动更新 | 最近更新：2026年12月07日 07:00</span>
 </div>
 
 ---
 
-## 2026年12月06
+## 2026年12月07
+
+### Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
+
+AI应用构建平台Anything宣布关闭，该公司一年前估值达1亿美元。
+
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/)
+
+---
+
+### SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
+
+SNL模拟了黄仁勋参议院听证会的“双党狂欢”，引发热议。
+
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/)
+
+---
+
+### Attorney General Todd Blanche doesn’t think Nvidia committed any crimes
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
+
+美国司法部长Todd Blanche认为英伟达未犯任何罪行。
+
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/)
+
+---
+
+### Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
+
+Pangram CEO承认其AI检测器非“完美无瑕”，呼吁行业勿夸大其词。
+
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/)
+
+---
 
 ### OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-OpenAI和Anthropic表示，最新发现的加密漏洞“不是即时威胁”。
+OpenAI和Anthropic表示，新发现的加密漏洞“不是立即威胁”。
 
 **来源：** [TechCrunch](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/)
 
 ---
 
-### YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts
+### 让合成语音摆脱“AI 味”，讯飞 TTS 进化到哪一步了
 
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
 
-YouTube宣布将停止从订阅收入中扣除“完全AI”音乐作品的分成。
+讯飞TTS最新进化，致力于让合成语音摆脱“AI味”，提升自然度与真实感。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/)
-
----
-
-### Jensen Huang does not recall
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
-
-NVIDIA CEO 黄仁勋在TechCrunch采访中否认了某些回忆。
-
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/)
+**来源：** [InfoQ](https://www.infoq.cn/article/GiFVJYtamrq1oowvsNA1)
 
 ---
 
-### In new SEC filing, Nvidia faults its own bosses as Huang probe continues
+### 从故障经验到可控进化：京东GOC Self-Evolving Agent 实践｜AICon北京
 
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
 
-Nvidia在最新SEC文件中指责公司高管，黄仁勋调查持续进行。
+京东在AICon北京分享GOC Self-Evolving Agent实践，从故障经验到可控进化，推动智能体自主进化。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/)
-
----
-
-### OpenAI’s annualized revenue reportedly hovers at $50B
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
-
-OpenAI年度营收达500亿美元，据TechCrunch报道。
-
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/)
+**来源：** [InfoQ](https://www.infoq.cn/article/rI6Uw9Zo7girCUlV9aBX)
 
 ---
 
@@ -70,29 +90,9 @@ OpenAI年度营收达500亿美元，据TechCrunch报道。
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
 
-DeepMind发布Gemini Robotics 2.5，提升机器人安全性、灵活性和学习速度。
+DeepMind发布Gemini Robotics 2.5，优化机器人安全性、灵巧度和学习速度，提升机器人智能水平。
 
 **来源：** [InfoQ](https://www.infoq.cn/article/BDDoiabRmViHsqQMrfYD)
-
----
-
-### Vercel 推出实验性看板，实现人类与代码智能体协同任务调度
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
-
-Vercel推出实验性看板，实现人类与代码智能体协同任务调度，提升开发效率。
-
-**来源：** [InfoQ](https://www.infoq.cn/article/XmvfSmNkTp214EKmZA4g)
-
----
-
-### 大模型后训练：AReno 训推一体架构设计｜AICon北京
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
-
-AReno训练推一体架构设计亮相AICon北京，聚焦大模型后训练效率提升。
-
-**来源：** [InfoQ](https://www.infoq.cn/article/P3Ua2QtTMwhiszcaGAva)
 
 ---
 
