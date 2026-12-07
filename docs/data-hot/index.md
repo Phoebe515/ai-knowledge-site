@@ -9,18 +9,38 @@ description: 盘点全网最新数据方向AI应用热点，涵盖数据分析�
 
 <div style="margin: 20px 0; padding: 12px 16px; background: #e3f2fd; border-radius: 8px; font-size: 13px; color: #1976d2; display: inline-flex; align-items: center; gap: 8px;">
   <span>⏰</span>
-  <span>每日更新两次（早9点、下午14点）| 最近更新：2026年12月06日 14:00</span>
+  <span>每日更新两次（早9点、下午14点）| 最近更新：2026年12月07日 09:00</span>
 </div>
 
 ---
 
-## 2026年12月06
+## 2026年12月07
+
+### SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing
+
+<span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
+
+美国《SNL》节目讽刺黄仁勋参议院听证会“双党狂欢”，涉及数据AI等科技议题。
+
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/)
+
+---
+
+### TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis
+
+<span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
+
+Motional CEO在TechCrunch Mobility上发表观点，探讨Zoox、AI在自动驾驶领域的应用，以及与现代汽车合作推进robotaxis规模化。
+
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/)
+
+---
 
 ### OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’
 
 <span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-OpenAI和Anthropic表示，新发现的密码学漏洞“不是即时威胁”，涉及数据AI安全。
+OpenAI和Anthropic表示，新发现的加密漏洞“不是立即威胁”，但需持续关注数据安全。
 
 **来源：** [TechCrunch](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/)
 
@@ -30,49 +50,19 @@ OpenAI和Anthropic表示，新发现的密码学漏洞“不是即时威胁”�
 
 <span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-Nvidia面临更大困境，CEO黄仁勋证词揭示公司数据AI业务问题。
+英伟达CEO黄仁勋的证词使公司数据AI问题加剧，TechCrunch报道。
 
 **来源：** [TechCrunch](https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/)
 
 ---
 
-### Data centers and startups face big changes with new permitting bill
-
-<span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
-
-新许可法案将影响数据中心和初创企业，可能加剧数据AI行业变革。
-
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/)
-
----
-
-### The biggest obstacle to runaway AI is paying for compute
-
-<span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
-
-计算成本是防止AI失控的最大障碍。
-
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/)
-
----
-
-### Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate
-
-<span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
-
-Nvidia CEO黄仁勋在参议院信誉受损，涉及数据AI领域政策问题。
-
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/)
-
----
-
-### 数据治理、AI Agent、系统安全如何协同演进？观测未来大会给出新答案
+### 当物理世界由模型推演，仿真迎来全新范式｜解析物原科技 TensorOrbit
 
 <span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
 
-观测未来大会探讨数据治理、AI Agent、系统安全协同演进，为数据AI领域提供新视角。
+物原科技TensorOrbit开启仿真新范式，通过模型推演物理世界，提升数据AI应用精度。
 
-**来源：** [InfoQ](https://www.infoq.cn/article/Quvj2kgAkqTjD2ysWeAm)
+**来源：** [InfoQ](https://www.infoq.cn/article/ju8sOzNkWTcT4AKELt0c)
 
 ---
 
@@ -80,7 +70,7 @@ Nvidia CEO黄仁勋在参议院信誉受损，涉及数据AI领域政策问题�
 
 <span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 MIT Tech Review</span>
 
-AI技术正从内部颠覆制药行业，通过数据分析优化研发流程，提高药物研发效率。
+AI技术正从内部颠覆制药行业，通过数据分析和模拟加速新药研发。
 
 **来源：** [MIT Tech Review](https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/)
 
@@ -90,7 +80,7 @@ AI技术正从内部颠覆制药行业，通过数据分析优化研发流程，
 
 <span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 MIT Tech Review</span>
 
-MIT Tech Review报道，空气呼吸发动机竞速最低地球轨道，数据AI技术助力提高推力和效率。
+MIT Tech Review报道称，新型呼吸空气发动机在最低地球轨道领域竞争激烈，AI技术助力优化发动机性能和降低成本。
 
 **来源：** [MIT Tech Review](https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/)
 
