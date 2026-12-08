@@ -9,70 +9,40 @@ description: 盘点全网最新数据方向AI应用热点，涵盖数据分析�
 
 <div style="margin: 20px 0; padding: 12px 16px; background: #e3f2fd; border-radius: 8px; font-size: 13px; color: #1976d2; display: inline-flex; align-items: center; gap: 8px;">
   <span>⏰</span>
-  <span>每日更新两次（早9点、下午14点）| 最近更新：2026年12月07日 14:00</span>
+  <span>每日更新两次（早9点、下午14点）| 最近更新：2026年12月08日 09:00</span>
 </div>
 
 ---
 
-## 2026年12月07
+## 2026年12月08
+
+### Meet the quantum diamond microscope — it could soon peer inside your brain
+
+<span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
+
+量子钻石显微镜问世，有望深入脑内观测，为数据AI提供精准脑神经成像数据。
+
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/07/meet-the-quantum-diamond-microscope-it-could-soon-peer-inside-your-brain/)
+
+---
 
 ### The plummeting price of bitcoin has put Trump Media in a difficult spot
 
 <span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-比特币价格暴跌令特朗普媒体集团陷入困境，AI技术助力其应对挑战，寻求新的盈利模式。
+比特币价格暴跌令特朗普媒体集团面临困境，AI预测模型需重新评估投资策略。
 
 **来源：** [TechCrunch](https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/)
 
 ---
 
-### OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations
+### OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations
 
 <span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-OpenAI试图驳回校园枪击案诉讼，但法官拒绝了其封存ChatGPT对话的请求。
+OpenAI试图驳回校园枪击案诉讼，但法官拒绝封存ChatGPT对话记录。
 
 **来源：** [TechCrunch](https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/)
-
----
-
-### SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing
-
-<span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
-
-美国《SNL》节目讽刺黄仁勋参议院听证会“双党派捧场”，涉及数据AI产业政策讨论。
-
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/)
-
----
-
-### TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis
-
-<span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
-
-Motional CEO讨论Zoox、AI在robotaxis中的应用，以及Hyundai在规模扩张中的角色。
-
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/)
-
----
-
-### OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’
-
-<span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
-
-OpenAI和Anthropic表示，近期发现的加密学漏洞“非立即威胁”，数据AI领域需关注相关风险防范。
-
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/)
-
----
-
-### 当物理世界由模型推演，仿真迎来全新范式｜解析物原科技 TensorOrbit
-
-<span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
-
-物原科技TensorOrbit引领仿真新范式，通过模型推演物理世界，实现数据AI的深度融合，推动仿真技术革新。
-
-**来源：** [InfoQ](https://www.infoq.cn/article/ju8sOzNkWTcT4AKELt0c)
 
 ---
 
@@ -80,7 +50,7 @@ OpenAI和Anthropic表示，近期发现的加密学漏洞“非立即威胁”�
 
 <span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 MIT Tech Review</span>
 
-AI技术正从内部颠覆药物行业，通过数据分析优化药物研发流程，提高效率。
+人工智能正从内部颠覆制药行业，通过数据分析优化药物研发流程，加速新药上市。
 
 **来源：** [MIT Tech Review](https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/)
 
@@ -90,7 +60,7 @@ AI技术正从内部颠覆药物行业，通过数据分析优化药物研发流
 
 <span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 MIT Tech Review</span>
 
-MIT Tech Review报道，航空呼吸引擎竞速低地球轨道，数据AI技术助力优化性能，推动航天发展。
+MIT Tech Review报道，空气呼吸引擎竞速进入地球最低轨道，数据AI技术助力优化性能与成本。
 
 **来源：** [MIT Tech Review](https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/)
 
