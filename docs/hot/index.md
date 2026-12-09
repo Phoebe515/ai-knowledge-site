@@ -9,90 +9,90 @@ description: 追踪AI领域最新动态，了解前沿技术与行业趋势
 
 <div style="margin: 20px 0; padding: 12px 16px; background: #fff3e0; border-radius: 8px; font-size: 13px; color: #f57c00; display: inline-flex; align-items: center; gap: 8px;">
   <span>⏰</span>
-  <span>每日早7点自动更新 | 最近更新：2026年12月08日 07:00</span>
+  <span>每日早7点自动更新 | 最近更新：2026年12月09日 07:00</span>
 </div>
 
 ---
 
-## 2026年12月08
+## 2026年12月09
 
-### Instinct and DoorDash team up for agent-led deliveries
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
-
-Instinct与DoorDash合作，推出由代理引领的配送服务。
-
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/)
-
----
-
-### Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up
+### Elon Musk’s Tesla-SpaceX mega-merger was never going to add up
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-Nvidia与北京监管部门秘密合作，助力中国AI实验室快速追赶。
+特斯拉与SpaceX的合并计划注定无法成行，两家公司业务模式迥异，合并前景不明。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/)
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/)
 
 ---
 
-### Suno wants to redefine what counts as AI-generated music with new label
+### Microsoft calls for AI laws, warning that agents are slipping out of human control
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-Suno推出全新音乐标签，旨在重新定义AI生成音乐的标准，推动音乐产业创新发展。
+微软呼吁制定AI法规，警告人工智能代理正脱离人类控制。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/)
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/)
 
 ---
 
-### OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations
+### Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-OpenAI欲驳回校园枪击案诉讼，但法官拒绝封存ChatGPT对话。
+机器人初创公司Mecka在两个月内完成新一轮融资，估值达14亿美元，融资金额1.26亿美元。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/)
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/)
 
 ---
 
-### Tesla, SpaceX call off merger over disagreements on valuation
+### Concept raises $18M to teach AI agents how to be good coworkers
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-特斯拉和SpaceX因估值分歧取消合并。
+Concept公司获1800万美元融资，致力于培训AI助手成为良好同事。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/)
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/)
 
 ---
 
-### 坦承 M3 失利、M4 只打 50 分！闫俊杰复盘 MiniMax 五个月的自我重构
+### Interesting fact: Nvidia took Enron’s place on the S&P 500
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
+
+Nvidia取代安然公司进入S&P 500，成为最新一员。这一变化反映了科技行业的崛起。
+
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/)
+
+---
+
+### 从单点提效到组织效能：企业服务运营的 Agent 规模化实践｜AICon北京
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
 
-闫俊杰复盘 MiniMax 五个月自我重构，坦承 M3 失利、M4 仅打 50 分，分析自我改进策略。
+AICon北京会上，企业服务运营专家分享Agent规模化实践，探讨从单点提效到组织效能的转变。
 
-**来源：** [InfoQ](https://www.infoq.cn/article/RfOPUh5jLiSRxa0o5lwU)
-
----
-
-### BBC、Zoom、宜家同时受波及？访客只打开网页，浏览器就可能加载恶意代码
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
-
-BBC、Zoom、宜家等知名网站或平台或受恶意代码影响，访客仅打开网页即可能遭受攻击。
-
-**来源：** [InfoQ](https://www.infoq.cn/article/CwlEZFgqNfjqqj4dtpzw)
+**来源：** [InfoQ](https://www.infoq.cn/article/VoTkApP0QAOtEV39F1xr)
 
 ---
 
-### AgentLoop 实践：用观测、评估与实验驱动 Agent 持续优化｜AICon北京
+### AgentOps：基于 Amazon Bedrock AgentCore 实现 Agentic AI 规模化运营
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
 
-在AICon北京，AgentLoop实践展示了如何通过观测、评估与实验持续优化Agent，提升AI应用效果。
+AgentOps利用Amazon Bedrock AgentCore技术，实现Agentic AI规模化运营，推动AI应用发展。
 
-**来源：** [InfoQ](https://www.infoq.cn/article/eKxYqr30hqcMN2NLGf2g)
+**来源：** [InfoQ](https://www.infoq.cn/article/xO2db4iKuCfm1XISKOBh)
+
+---
+
+### 基于 Amazon Bedrock AgentCore，SailPoint 如何实现 AI Agent 的身份安全治理
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
+
+SailPoint利用Amazon Bedrock AgentCore，实现AI Agent身份安全治理，提升安全自动化和智能化。
+
+**来源：** [InfoQ](https://www.infoq.cn/article/4f6lMwhr64pRY1hEo9FZ)
 
 ---
 
