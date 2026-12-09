@@ -9,40 +9,20 @@ description: 盘点全网最新数据方向AI应用热点，涵盖数据分析�
 
 <div style="margin: 20px 0; padding: 12px 16px; background: #e3f2fd; border-radius: 8px; font-size: 13px; color: #1976d2; display: inline-flex; align-items: center; gap: 8px;">
   <span>⏰</span>
-  <span>每日更新两次（早9点、下午14点）| 最近更新：2026年12月08日 14:00</span>
+  <span>每日更新两次（早9点、下午14点）| 最近更新：2026年12月09日 14:00</span>
 </div>
 
 ---
 
-## 2026年12月08
+## 2026年12月09
 
-### Meet the quantum diamond microscope — it could soon peer inside your brain
-
-<span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
-
-量子钻石显微镜问世，有望实现脑内微观成像，为数据AI分析提供全新视角。
-
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/07/meet-the-quantum-diamond-microscope-it-could-soon-peer-inside-your-brain/)
-
----
-
-### The plummeting price of bitcoin has put Trump Media in a difficult spot
+### Anthropic bans use of Claude to research vulnerabilities in widely used encryption
 
 <span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-特朗普媒体集团面临困境，因比特币价格暴跌，影响其广告收入和AI数据分析业务。
+Anthropic禁止使用Claude研究常用加密算法漏洞，强调数据AI安全与合规。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/)
-
----
-
-### OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations
-
-<span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
-
-OpenAI试图驳回校园枪击案诉讼，但法官拒绝封存ChatGPT对话。
-
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/)
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/)
 
 ---
 
@@ -50,7 +30,7 @@ OpenAI试图驳回校园枪击案诉讼，但法官拒绝封存ChatGPT对话。
 
 <span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 MIT Tech Review</span>
 
-人工智能正在从内部渗透药物行业，通过数据分析和算法优化，加速药物研发和生产流程。
+AI技术正从内部渗透药物行业，通过数据分析与预测，影响药物研发与生产流程。
 
 **来源：** [MIT Tech Review](https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/)
 
@@ -60,7 +40,7 @@ OpenAI试图驳回校园枪击案诉讼，但法官拒绝封存ChatGPT对话。
 
 <span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 MIT Tech Review</span>
 
-MIT Tech Review报道，空气呼吸引擎竞速至最低地球轨道，数据AI助力优化性能。
+MIT Tech Review报道称，空呼吸引擎正竞逐低地球轨道，其性能将借助数据AI优化。
 
 **来源：** [MIT Tech Review](https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/)
 
