@@ -9,90 +9,90 @@ description: 追踪AI领域最新动态，了解前沿技术与行业趋势
 
 <div style="margin: 20px 0; padding: 12px 16px; background: #fff3e0; border-radius: 8px; font-size: 13px; color: #f57c00; display: inline-flex; align-items: center; gap: 8px;">
   <span>⏰</span>
-  <span>每日早7点自动更新 | 最近更新：2026年12月09日 07:00</span>
+  <span>每日早7点自动更新 | 最近更新：2026年12月10日 07:00</span>
 </div>
 
 ---
 
-## 2026年12月09
+## 2026年12月10
 
-### Elon Musk’s Tesla-SpaceX mega-merger was never going to add up
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
-
-特斯拉与SpaceX的合并计划注定无法成行，两家公司业务模式迥异，合并前景不明。
-
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/)
-
----
-
-### Microsoft calls for AI laws, warning that agents are slipping out of human control
+### Nothing plans to be more than a challenger in AI wearables, says Carl Pei
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-微软呼吁制定AI法规，警告人工智能代理正脱离人类控制。
+Nothing宣布将成为AI可穿戴设备的挑战者，公司创始人Carl Pei表示将加大研发投入。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/)
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/)
 
 ---
 
-### Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round
+### Nvidia just issued a slew of new warnings about problems with its business
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-机器人初创公司Mecka在两个月内完成新一轮融资，估值达14亿美元，融资金额1.26亿美元。
+Nvidia发布多项业务警告，指出其面临诸多问题。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/)
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/)
 
 ---
 
-### Concept raises $18M to teach AI agents how to be good coworkers
+### Former product chief at X launches trust infrastructure startup called Foil
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-Concept公司获1800万美元融资，致力于培训AI助手成为良好同事。
+前X产品总监创立信任基础设施初创公司Foil。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/)
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/)
 
 ---
 
-### Interesting fact: Nvidia took Enron’s place on the S&P 500
+### AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-Nvidia取代安然公司进入S&P 500，成为最新一员。这一变化反映了科技行业的崛起。
+AI药物发现初创公司Valkai完成由Sequoia、Index和a16z领投的新一轮融资，估值达15亿美元。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/)
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/)
 
 ---
 
-### 从单点提效到组织效能：企业服务运营的 Agent 规模化实践｜AICon北京
+### Nvidia has reduced CEO Jensen Huang’s salary to $1
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
+
+Nvidia宣布降低CEO黄仁勋年薪至1美元，以彰显公司财务紧缩。
+
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/)
+
+---
+
+### 跑分不及GPT Image 2.6，但网友实测发现 Nano Banana 3 更有生产力
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
 
-AICon北京会上，企业服务运营专家分享Agent规模化实践，探讨从单点提效到组织效能的转变。
+Nano Banana 3跑分不及GPT Image 2.6，但网友实测显示其在生产力方面更胜一筹。
 
-**来源：** [InfoQ](https://www.infoq.cn/article/VoTkApP0QAOtEV39F1xr)
-
----
-
-### AgentOps：基于 Amazon Bedrock AgentCore 实现 Agentic AI 规模化运营
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
-
-AgentOps利用Amazon Bedrock AgentCore技术，实现Agentic AI规模化运营，推动AI应用发展。
-
-**来源：** [InfoQ](https://www.infoq.cn/article/xO2db4iKuCfm1XISKOBh)
+**来源：** [InfoQ](https://www.infoq.cn/article/PZOkZFrteRTrU2H4XtDH)
 
 ---
 
-### 基于 Amazon Bedrock AgentCore，SailPoint 如何实现 AI Agent 的身份安全治理
+### AI 时代的设计生产一体化：企业级 UI 代码高可用交付实践｜AICon北京
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
 
-SailPoint利用Amazon Bedrock AgentCore，实现AI Agent身份安全治理，提升安全自动化和智能化。
+AICon北京探讨企业级UI代码高可用交付实践，推动设计生产一体化进程。
 
-**来源：** [InfoQ](https://www.infoq.cn/article/4f6lMwhr64pRY1hEo9FZ)
+**来源：** [InfoQ](https://www.infoq.cn/article/Z5w2Ny3cGuYqV0XBjkPv)
+
+---
+
+### 昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
+
+昆仑万维Skywork AI发布全球首个全音频一体化模型SkyAudio，实现音频处理全流程自动化。
+
+**来源：** [InfoQ](https://www.infoq.cn/article/ISMkoZNtxhHdZz5YcRG0)
 
 ---
 
