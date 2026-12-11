@@ -9,90 +9,90 @@ description: 追踪AI领域最新动态，了解前沿技术与行业趋势
 
 <div style="margin: 20px 0; padding: 12px 16px; background: #fff3e0; border-radius: 8px; font-size: 13px; color: #f57c00; display: inline-flex; align-items: center; gap: 8px;">
   <span>⏰</span>
-  <span>每日早7点自动更新 | 最近更新：2026年12月10日 07:00</span>
+  <span>每日早7点自动更新 | 最近更新：2026年12月11日 07:00</span>
 </div>
 
 ---
 
-## 2026年12月10
+## 2026年12月11
 
-### Nothing plans to be more than a challenger in AI wearables, says Carl Pei
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
-
-Nothing宣布将成为AI可穿戴设备的挑战者，公司创始人Carl Pei表示将加大研发投入。
-
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/)
-
----
-
-### Nvidia just issued a slew of new warnings about problems with its business
+### AI agent Instinct rolls out its own app ahead of WhatsApp removal
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-Nvidia发布多项业务警告，指出其面临诸多问题。
+AI代理Instinct推出自研应用，应对WhatsApp即将下架。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/)
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/)
 
 ---
 
-### Former product chief at X launches trust infrastructure startup called Foil
+### Nvidia’s stock gives back its Huang bump entirely
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-前X产品总监创立信任基础设施初创公司Foil。
+Nvidia股价回吐黄仁勋效应，完全抹去涨幅。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/)
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/)
 
 ---
 
-### AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z
+### Here is Jensen Huang’s plan to stop Nvidia chip diversion
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-AI药物发现初创公司Valkai完成由Sequoia、Index和a16z领投的新一轮融资，估值达15亿美元。
+黄仁勋提出Nvidia芯片转用计划，旨在遏制芯片分配问题。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/)
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/)
 
 ---
 
-### Nvidia has reduced CEO Jensen Huang’s salary to $1
+### Google engineer resigns over ‘reckless pace of AI development’
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-Nvidia宣布降低CEO黄仁勋年薪至1美元，以彰显公司财务紧缩。
+谷歌工程师因对AI发展速度不满辞职，引发业界关注。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/)
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/)
 
 ---
 
-### 跑分不及GPT Image 2.6，但网友实测发现 Nano Banana 3 更有生产力
+### Gemini in Chrome can now automatically apply saved AI skills
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
+
+Gemini浏览器扩展Chrome版新增自动应用AI技能功能，提升用户体验。
+
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/)
+
+---
+
+### AI 带来 5–10 倍研发提速，为什么他们没走“减人降本”的路？
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
 
-Nano Banana 3跑分不及GPT Image 2.6，但网友实测显示其在生产力方面更胜一筹。
+AI技术显著提升研发效率5-10倍，企业却未选择减人降本，原因在于AI助力创新，优化研发流程。
 
-**来源：** [InfoQ](https://www.infoq.cn/article/PZOkZFrteRTrU2H4XtDH)
-
----
-
-### AI 时代的设计生产一体化：企业级 UI 代码高可用交付实践｜AICon北京
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
-
-AICon北京探讨企业级UI代码高可用交付实践，推动设计生产一体化进程。
-
-**来源：** [InfoQ](https://www.infoq.cn/article/Z5w2Ny3cGuYqV0XBjkPv)
+**来源：** [InfoQ](https://www.infoq.cn/article/FQXLC0c3MgVK2xqKQfvf)
 
 ---
 
-### 昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio
+### 业务都在自己搭 Agent，技术团队该做什么？一次 Quick 共创实验
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
 
-昆仑万维Skywork AI发布全球首个全音频一体化模型SkyAudio，实现音频处理全流程自动化。
+Quick 共创实验探讨技术团队在业务自建 Agent 时代的角色定位，引发行业关注。
 
-**来源：** [InfoQ](https://www.infoq.cn/article/ISMkoZNtxhHdZz5YcRG0)
+**来源：** [InfoQ](https://www.infoq.cn/article/xPe4iaMpK3USmh5iTu0b)
+
+---
+
+### 企业级自研 Agent 平台如何从 0 到 1、从 1 到 10：HClaw 货拉拉实践｜AICon北京
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
+
+HClaw 货拉拉在 AICon 北京分享企业级自研 Agent 平台实践，探讨从 0 到 1、1 到 10 的成长历程。
+
+**来源：** [InfoQ](https://www.infoq.cn/article/LVSBYo4UEY6mai0XfOOf)
 
 ---
 
