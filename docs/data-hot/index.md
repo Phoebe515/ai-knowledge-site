@@ -9,30 +9,50 @@ description: 盘点全网最新数据方向AI应用热点，涵盖数据分析�
 
 <div style="margin: 20px 0; padding: 12px 16px; background: #e3f2fd; border-radius: 8px; font-size: 13px; color: #1976d2; display: inline-flex; align-items: center; gap: 8px;">
   <span>⏰</span>
-  <span>每日更新两次（早9点、下午14点）| 最近更新：2026年12月10日 14:00</span>
+  <span>每日更新两次（早9点、下午14点）| 最近更新：2026年12月11日 14:00</span>
 </div>
 
 ---
 
-## 2026年12月10
+## 2026年12月11
 
-### Former product chief at X launches trust infrastructure startup called Foil
+### It shouldn’t be this easy to launch an online smear campaign
 
 <span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-前X产品总监创立信任基础设施初创公司Foil，专注数据安全和AI领域。
+TechCrunch报道，当前网络恶意诽谤活动过于容易发起，凸显数据AI在内容监管方面的挑战。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/)
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/)
 
 ---
 
-### Senator Hawley introduces a data center moratorium bill, the first from a Republican
+### FBI data breach exposed personal information of 100,000 people, lawmaker says
 
 <span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-美国共和党参议员霍利提出数据中心禁令法案，旨在缓解数据AI领域资源分配压力。
+FBI数据泄露事件暴露10万人个人信息，涉及敏感数据AI应用安全引发关注。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/)
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/)
+
+---
+
+### Nscale’s Anthropic data center on hold as Nvidia’s austerity bites
+
+<span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
+
+Nscale的Anthropic数据中心因Nvidia成本削减政策暂停，数据AI项目受影响。
+
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/)
+
+---
+
+### AI is infiltrating IVF. We don’t know if it’s actually helping.
+
+<span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 MIT Tech Review</span>
+
+MIT Tech Review报道称，AI技术正渗入辅助生殖领域，但其效果尚不明朗。
+
+**来源：** [MIT Tech Review](https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/)
 
 ---
 
