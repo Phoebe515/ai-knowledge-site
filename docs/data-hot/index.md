@@ -9,18 +9,18 @@ description: 盘点全网最新数据方向AI应用热点，涵盖数据分析�
 
 <div style="margin: 20px 0; padding: 12px 16px; background: #e3f2fd; border-radius: 8px; font-size: 13px; color: #1976d2; display: inline-flex; align-items: center; gap: 8px;">
   <span>⏰</span>
-  <span>每日更新两次（早9点、下午14点）| 最近更新：2026年12月11日 14:00</span>
+  <span>每日更新两次（早9点、下午14点）| 最近更新：2026年12月12日 09:00</span>
 </div>
 
 ---
 
-## 2026年12月11
+## 2026年12月12
 
 ### It shouldn’t be this easy to launch an online smear campaign
 
 <span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-TechCrunch报道，当前网络恶意诽谤活动过于容易发起，凸显数据AI在内容监管方面的挑战。
+TechCrunch报道称，当前网络污蔑行为轻易发生，数据AI在信息传播中的作用备受关注。
 
 **来源：** [TechCrunch](https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/)
 
@@ -30,19 +30,9 @@ TechCrunch报道，当前网络恶意诽谤活动过于容易发起，凸显数�
 
 <span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-FBI数据泄露事件暴露10万人个人信息，涉及敏感数据AI应用安全引发关注。
+FBI数据泄露事件暴露10万人个人信息，涉及数据AI安全风险。
 
 **来源：** [TechCrunch](https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/)
-
----
-
-### Nscale’s Anthropic data center on hold as Nvidia’s austerity bites
-
-<span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
-
-Nscale的Anthropic数据中心因Nvidia成本削减政策暂停，数据AI项目受影响。
-
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/)
 
 ---
 
@@ -50,7 +40,7 @@ Nscale的Anthropic数据中心因Nvidia成本削减政策暂停，数据AI项目
 
 <span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 MIT Tech Review</span>
 
-MIT Tech Review报道称，AI技术正渗入辅助生殖领域，但其效果尚不明朗。
+AI技术正应用于辅助试管婴儿（IVF）治疗，但其效果尚不明确。MIT Tech Review提出疑问，AI在IVF中的作用尚待验证。
 
 **来源：** [MIT Tech Review](https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/)
 
