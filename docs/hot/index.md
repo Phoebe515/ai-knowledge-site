@@ -9,90 +9,90 @@ description: 追踪AI领域最新动态，了解前沿技术与行业趋势
 
 <div style="margin: 20px 0; padding: 12px 16px; background: #fff3e0; border-radius: 8px; font-size: 13px; color: #f57c00; display: inline-flex; align-items: center; gap: 8px;">
   <span>⏰</span>
-  <span>每日早7点自动更新 | 最近更新：2026年12月11日 07:00</span>
+  <span>每日早7点自动更新 | 最近更新：2026年12月12日 07:00</span>
 </div>
 
 ---
 
-## 2026年12月11
+## 2026年12月12
 
-### AI agent Instinct rolls out its own app ahead of WhatsApp removal
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
-
-AI代理Instinct推出自研应用，应对WhatsApp即将下架。
-
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/)
-
----
-
-### Nvidia’s stock gives back its Huang bump entirely
+### Zoox co-founder’s newest project is a shape-shifting delivery robot
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-Nvidia股价回吐黄仁勋效应，完全抹去涨幅。
+Zoox联合创始人推出新型可变形配送机器人，旨在提升物流效率。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/)
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/)
 
 ---
 
-### Here is Jensen Huang’s plan to stop Nvidia chip diversion
+### SpaceX is building a 64-foot wall around its data center. Will it stop complaints?
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-黄仁勋提出Nvidia芯片转用计划，旨在遏制芯片分配问题。
+SpaceX在其数据中心外围建造64英尺高墙，旨在解决噪音投诉问题。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/)
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/)
 
 ---
 
-### Google engineer resigns over ‘reckless pace of AI development’
+### SpaceX-inspired heat pump startup raises $320M to cool data centers
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-谷歌工程师因对AI发展速度不满辞职，引发业界关注。
+SpaceX启发型热泵初创公司筹集3.2亿美元，用于冷却数据中心。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/)
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/)
 
 ---
 
-### Gemini in Chrome can now automatically apply saved AI skills
+### Sex, drugs, and security clearances: The trouble with nationalizing AI
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-Gemini浏览器扩展Chrome版新增自动应用AI技能功能，提升用户体验。
+国家化AI引发担忧：涉色情、毒品、安全许可等问题。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/)
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/)
 
 ---
 
-### AI 带来 5–10 倍研发提速，为什么他们没走“减人降本”的路？
+### Jensen Huang had another bad day in Congress
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
+
+黄仁勋在国会遭遇另一场尴尬，面临议员质询和批评。
+
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/)
+
+---
+
+### 快手 Vision 设计 Agent 的多智能体与人机协同实践｜AICon北京
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
 
-AI技术显著提升研发效率5-10倍，企业却未选择减人降本，原因在于AI助力创新，优化研发流程。
+快手在AICon北京分享其Vision设计Agent的多智能体与人机协同实践，展示智能设计新成果。
 
-**来源：** [InfoQ](https://www.infoq.cn/article/FQXLC0c3MgVK2xqKQfvf)
-
----
-
-### 业务都在自己搭 Agent，技术团队该做什么？一次 Quick 共创实验
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
-
-Quick 共创实验探讨技术团队在业务自建 Agent 时代的角色定位，引发行业关注。
-
-**来源：** [InfoQ](https://www.infoq.cn/article/xPe4iaMpK3USmh5iTu0b)
+**来源：** [InfoQ](https://www.infoq.cn/article/PdR8vDsy5Y5CFo6zMa53)
 
 ---
 
-### 企业级自研 Agent 平台如何从 0 到 1、从 1 到 10：HClaw 货拉拉实践｜AICon北京
+### 面向持续变化的长期工作：数字员工 Agent 的架构设计与落地实践｜AICon北京
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
 
-HClaw 货拉拉在 AICon 北京分享企业级自研 Agent 平台实践，探讨从 0 到 1、1 到 10 的成长历程。
+AICon北京探讨数字员工Agent架构设计与落地实践，聚焦持续变化的长期工作场景。
 
-**来源：** [InfoQ](https://www.infoq.cn/article/LVSBYo4UEY6mai0XfOOf)
+**来源：** [InfoQ](https://www.infoq.cn/article/EL2XLV18hFXzxo9WIqo2)
+
+---
+
+### 我看着没问题：评判 AI 输出，需要你自身具备知识基础
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
+
+评判AI输出需具备相应知识基础，否则难以准确评估其质量。
+
+**来源：** [InfoQ](https://www.infoq.cn/article/H5K2ZsqZHIyT2mKm2E8C)
 
 ---
 
