@@ -9,18 +9,48 @@ description: 追踪AI领域最新动态，了解前沿技术与行业趋势
 
 <div style="margin: 20px 0; padding: 12px 16px; background: #fff3e0; border-radius: 8px; font-size: 13px; color: #f57c00; display: inline-flex; align-items: center; gap: 8px;">
   <span>⏰</span>
-  <span>每日早7点自动更新 | 最近更新：2026年12月12日 07:00</span>
+  <span>每日早7点自动更新 | 最近更新：2026年12月13日 07:00</span>
 </div>
 
 ---
 
-## 2026年12月12
+## 2026年12月13
+
+### Google may have paused its work with data labeling startup Mercor
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
+
+谷歌可能已暂停与数据标注初创公司Mercor的合作。
+
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/)
+
+---
+
+### Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
+
+前OpenAI和Anthropic安全专家呼吁立法者限制前雇主。
+
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/)
+
+---
+
+### OpenAI reportedly sees major revenue slowdown
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
+
+OpenAI营收增长放缓，据TechCrunch报道，公司面临收入增速减缓挑战。
+
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/)
+
+---
 
 ### Zoox co-founder’s newest project is a shape-shifting delivery robot
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-Zoox联合创始人推出新型可变形配送机器人，旨在提升物流效率。
+Zoox联合创始人推出新型变形配送机器人，有望革新物流行业。
 
 **来源：** [TechCrunch](https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/)
 
@@ -30,69 +60,39 @@ Zoox联合创始人推出新型可变形配送机器人，旨在提升物流效�
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-SpaceX在其数据中心外围建造64英尺高墙，旨在解决噪音投诉问题。
+SpaceX在其数据中心周围建造64英尺高墙，旨在解决用户投诉问题。
 
 **来源：** [TechCrunch](https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/)
 
 ---
 
-### SpaceX-inspired heat pump startup raises $320M to cool data centers
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
-
-SpaceX启发型热泵初创公司筹集3.2亿美元，用于冷却数据中心。
-
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/)
-
----
-
-### Sex, drugs, and security clearances: The trouble with nationalizing AI
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
-
-国家化AI引发担忧：涉色情、毒品、安全许可等问题。
-
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/)
-
----
-
-### Jensen Huang had another bad day in Congress
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
-
-黄仁勋在国会遭遇另一场尴尬，面临议员质询和批评。
-
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/)
-
----
-
-### 快手 Vision 设计 Agent 的多智能体与人机协同实践｜AICon北京
+### AiNative 时代，重塑研发团队的“注意力机制”｜AICon北京
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
 
-快手在AICon北京分享其Vision设计Agent的多智能体与人机协同实践，展示智能设计新成果。
+AICon北京研讨会聚焦AI Native时代研发团队注意力机制的重塑，探讨提升团队效率与创新能力。
 
-**来源：** [InfoQ](https://www.infoq.cn/article/PdR8vDsy5Y5CFo6zMa53)
-
----
-
-### 面向持续变化的长期工作：数字员工 Agent 的架构设计与落地实践｜AICon北京
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
-
-AICon北京探讨数字员工Agent架构设计与落地实践，聚焦持续变化的长期工作场景。
-
-**来源：** [InfoQ](https://www.infoq.cn/article/EL2XLV18hFXzxo9WIqo2)
+**来源：** [InfoQ](https://www.infoq.cn/article/k8Pa7iX4G8FVdmioRy9p)
 
 ---
 
-### 我看着没问题：评判 AI 输出，需要你自身具备知识基础
+### openJiuwen CoRSI 首发 FAST-Evolve：提出「三权分立」理念，刷新算法进化多项 SOTA
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
 
-评判AI输出需具备相应知识基础，否则难以准确评估其质量。
+openJiuwen CoRSI 首次发布FAST-Evolve算法，提出“三权分立”理念，在多个算法进化指标上刷新SOTA。
 
-**来源：** [InfoQ](https://www.infoq.cn/article/H5K2ZsqZHIyT2mKm2E8C)
+**来源：** [InfoQ](https://www.infoq.cn/article/My3VNkA7CfubpAhXgbKX)
+
+---
+
+### 用了 AI，为什么还不是 AI Native？从 FDE 到研发团队的组织重构｜AICon北京
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
+
+AICon北京探讨如何实现AI Native，从FDE到研发团队组织重构，以更好地发挥AI潜力。
+
+**来源：** [InfoQ](https://www.infoq.cn/article/HudecAvLqT7KaIJ8dtKr)
 
 ---
 
