@@ -9,30 +9,30 @@ description: 盘点全网最新数据方向AI应用热点，涵盖数据分析�
 
 <div style="margin: 20px 0; padding: 12px 16px; background: #e3f2fd; border-radius: 8px; font-size: 13px; color: #1976d2; display: inline-flex; align-items: center; gap: 8px;">
   <span>⏰</span>
-  <span>每日更新两次（早9点、下午14点）| 最近更新：2026年12月12日 14:00</span>
+  <span>每日更新两次（早9点、下午14点）| 最近更新：2026年12月13日 14:00</span>
 </div>
 
 ---
 
-## 2026年12月12
+## 2026年12月13
 
 ### It shouldn’t be this easy to launch an online smear campaign
 
 <span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-TechCrunch报道，当前网络恶意抹黑行为过于简单，暴露数据AI在内容审核方面的不足。
+TechCrunch报道，当前网络诽谤行为轻易发生，凸显数据AI领域监管亟需加强。
 
 **来源：** [TechCrunch](https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/)
 
 ---
 
-### FBI data breach exposed personal information of 100,000 people, lawmaker says
+### Azure HorizonDB 正式上线，内置向量检索与 AI 能力的 PostgreSQL 数据库
 
-<span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
+<span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
 
-美国FBI数据泄露事件暴露10万人个人信息，涉及数据AI领域安全漏洞。
+Azure HorizonDB 正式上线，集成向量检索与AI能力，为PostgreSQL数据库注入智能化检索功能。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/10/fbi-data-breach-exposed-personal-information-of-100000-people-lawmaker-says/)
+**来源：** [InfoQ](https://www.infoq.cn/article/E9ODYueYlXEEwaXj3Yuj)
 
 ---
 
@@ -40,7 +40,7 @@ TechCrunch报道，当前网络恶意抹黑行为过于简单，暴露数据AI�
 
 <span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 MIT Tech Review</span>
 
-AI技术正渗透到试管婴儿领域，但其实际效果尚不明确。
+MIT Tech Review报道，AI技术正渗透辅助生殖领域，但其实际效果尚不明朗。
 
 **来源：** [MIT Tech Review](https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/)
 
