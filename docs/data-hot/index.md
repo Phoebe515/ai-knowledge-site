@@ -9,30 +9,50 @@ description: 盘点全网最新数据方向AI应用热点，涵盖数据分析�
 
 <div style="margin: 20px 0; padding: 12px 16px; background: #e3f2fd; border-radius: 8px; font-size: 13px; color: #1976d2; display: inline-flex; align-items: center; gap: 8px;">
   <span>⏰</span>
-  <span>每日更新两次（早9点、下午14点）| 最近更新：2026年12月13日 14:00</span>
+  <span>每日更新两次（早9点、下午14点）| 最近更新：2026年12月14日 14:00</span>
 </div>
 
 ---
 
-## 2026年12月13
+## 2026年12月14
 
-### It shouldn’t be this easy to launch an online smear campaign
+### Claude users’ biggest request is AI safety
 
 <span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-TechCrunch报道，当前网络诽谤行为轻易发生，凸显数据AI领域监管亟需加强。
+Claude用户最迫切需求是AI安全，呼吁加强数据AI安全监管。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/10/it-shouldnt-be-this-easy-to-launch-an-online-smear-campaign/)
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/)
 
 ---
 
-### Azure HorizonDB 正式上线，内置向量检索与 AI 能力的 PostgreSQL 数据库
+### TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off
+
+<span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
+
+Rivian在自动驾驶领域的投资初见成效，TechCrunch报道其自动驾驶技术开始实现商业化应用，助力公司业绩提升。
+
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/)
+
+---
+
+### AI 应用背后的数据库架构与工程实践 | 腾讯云数据库 DBTalk
 
 <span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
 
-Azure HorizonDB 正式上线，集成向量检索与AI能力，为PostgreSQL数据库注入智能化检索功能。
+腾讯云数据库DBTalk探讨AI应用数据库架构与工程实践，解析数据AI领域关键技术。
 
-**来源：** [InfoQ](https://www.infoq.cn/article/E9ODYueYlXEEwaXj3Yuj)
+**来源：** [InfoQ](https://www.infoq.cn/video/l5Qr8RL5whCJg0QuPD5r)
+
+---
+
+### TDSQL-C 新架构 2.0：AI时代全新升级的云数据库底座
+
+<span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
+
+TDSQL-C新架构2.0发布，AI时代全新升级的云数据库底座，强化数据AI处理能力，助力企业数字化转型。
+
+**来源：** [InfoQ](https://www.infoq.cn/article/0z1hV8ueiMVvkqjhXT1L)
 
 ---
 
@@ -40,7 +60,7 @@ Azure HorizonDB 正式上线，集成向量检索与AI能力，为PostgreSQL数�
 
 <span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 MIT Tech Review</span>
 
-MIT Tech Review报道，AI技术正渗透辅助生殖领域，但其实际效果尚不明朗。
+MIT Tech Review报道，AI技术正应用于辅助IVF，但其实际效果尚不明确。
 
 **来源：** [MIT Tech Review](https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/)
 
