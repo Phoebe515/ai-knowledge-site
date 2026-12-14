@@ -9,12 +9,52 @@ description: 追踪AI领域最新动态，了解前沿技术与行业趋势
 
 <div style="margin: 20px 0; padding: 12px 16px; background: #fff3e0; border-radius: 8px; font-size: 13px; color: #f57c00; display: inline-flex; align-items: center; gap: 8px;">
   <span>⏰</span>
-  <span>每日早7点自动更新 | 最近更新：2026年12月13日 07:00</span>
+  <span>每日早7点自动更新 | 最近更新：2026年12月14日 07:00</span>
 </div>
 
 ---
 
-## 2026年12月13
+## 2026年12月14
+
+### In 2027, Apple could launch smart glasses and so many iPhones
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
+
+据TechCrunch报道，2027年苹果可能推出智能眼镜及多款iPhone。
+
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/)
+
+---
+
+### Claude users’ biggest request is AI safety
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
+
+Claude用户最强烈需求是AI安全。TechCrunch报道，用户呼吁加强AI伦理和安全保障，以避免潜在风险。
+
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/)
+
+---
+
+### There’s more to the AI viking slop that’s circulating the internet
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
+
+互联网上流传的AI维京垃圾内容背后，隐藏着复杂的技术和伦理问题。TechCrunch深入解析。
+
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/)
+
+---
+
+### Researchers found that video games like Tetris can hinder AI cyberattacks
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
+
+研究人员发现，类似俄罗斯方块的游戏可干扰AI网络攻击。TechCrunch报道，这一发现有助于提升网络安全。
+
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/)
+
+---
 
 ### Google may have paused its work with data labeling startup Mercor
 
@@ -26,73 +66,33 @@ description: 追踪AI领域最新动态，了解前沿技术与行业趋势
 
 ---
 
-### Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
-
-前OpenAI和Anthropic安全专家呼吁立法者限制前雇主。
-
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/)
-
----
-
-### OpenAI reportedly sees major revenue slowdown
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
-
-OpenAI营收增长放缓，据TechCrunch报道，公司面临收入增速减缓挑战。
-
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/)
-
----
-
-### Zoox co-founder’s newest project is a shape-shifting delivery robot
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
-
-Zoox联合创始人推出新型变形配送机器人，有望革新物流行业。
-
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/)
-
----
-
-### SpaceX is building a 64-foot wall around its data center. Will it stop complaints?
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
-
-SpaceX在其数据中心周围建造64英尺高墙，旨在解决用户投诉问题。
-
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/)
-
----
-
-### AiNative 时代，重塑研发团队的“注意力机制”｜AICon北京
+### 不抽帧、不上云，如何让多模态大模型实时看懂视频？
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
 
-AICon北京研讨会聚焦AI Native时代研发团队注意力机制的重塑，探讨提升团队效率与创新能力。
+探讨多模态大模型如何实时处理视频，实现不抽帧、不上云的解决方案。
 
-**来源：** [InfoQ](https://www.infoq.cn/article/k8Pa7iX4G8FVdmioRy9p)
-
----
-
-### openJiuwen CoRSI 首发 FAST-Evolve：提出「三权分立」理念，刷新算法进化多项 SOTA
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
-
-openJiuwen CoRSI 首次发布FAST-Evolve算法，提出“三权分立”理念，在多个算法进化指标上刷新SOTA。
-
-**来源：** [InfoQ](https://www.infoq.cn/article/My3VNkA7CfubpAhXgbKX)
+**来源：** [InfoQ](https://www.infoq.cn/article/WSolFmmYpsRoNhxjjFqw)
 
 ---
 
-### 用了 AI，为什么还不是 AI Native？从 FDE 到研发团队的组织重构｜AICon北京
+### 谷歌开源 ABFS，助力大型 Git 仓库加速开发
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
 
-AICon北京探讨如何实现AI Native，从FDE到研发团队组织重构，以更好地发挥AI潜力。
+谷歌开源ABFS，优化大型Git仓库性能，助力开发加速。
 
-**来源：** [InfoQ](https://www.infoq.cn/article/HudecAvLqT7KaIJ8dtKr)
+**来源：** [InfoQ](https://www.infoq.cn/article/lsr2E99zlKesegS5Lgzo)
+
+---
+
+### Think Tasks, Not Tokens：重新思考 Agent 时代的云计算
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
+
+重新思考云计算在Agent时代的发展，InfoQ提出“Think Tasks, Not Tokens”理念，强调以任务为中心，而非单一token，推动云计算技术革新。
+
+**来源：** [InfoQ](https://www.infoq.cn/article/lfD7RfLSYeh12eFzVFb1)
 
 ---
 

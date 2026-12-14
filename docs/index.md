@@ -20,11 +20,11 @@ hero:
 <script setup>
 import { ref, onMounted } from 'vue'
 
-const updateTime = ref('2026年12月13日 07:00')
+const updateTime = ref('2026年12月14日 07:00')
 const hotNews = ref([
-  { title: '谷歌暂停与Mercor合作', desc: 'TechCrunch', date: '2026-12-13' },
-  { title: '前OpenAI员工呼吁立法限制前雇主', desc: 'TechCrunch', date: '2026-12-13' },
-  { title: 'OpenAI收入增速放缓', desc: 'TechCrunch', date: '2026-12-13' }
+  { title: '2027年苹果将推智能眼镜及多款iPhone', desc: 'TechCrunch', date: '2026-12-14' },
+  { title: '用户最求：AI安全', desc: 'TechCrunch', date: '2026-12-14' },
+  { title: '互联网流传AI维京垃圾不止一面', desc: 'TechCrunch', date: '2026-12-14' }
 ])
 </script>
 
