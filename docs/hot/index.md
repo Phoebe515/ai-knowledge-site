@@ -9,90 +9,90 @@ description: 追踪AI领域最新动态，了解前沿技术与行业趋势
 
 <div style="margin: 20px 0; padding: 12px 16px; background: #fff3e0; border-radius: 8px; font-size: 13px; color: #f57c00; display: inline-flex; align-items: center; gap: 8px;">
   <span>⏰</span>
-  <span>每日早7点自动更新 | 最近更新：2026年12月14日 07:00</span>
+  <span>每日早7点自动更新 | 最近更新：2026年12月15日 07:00</span>
 </div>
 
 ---
 
-## 2026年12月14
+## 2026年12月15
 
-### In 2027, Apple could launch smart glasses and so many iPhones
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
-
-据TechCrunch报道，2027年苹果可能推出智能眼镜及多款iPhone。
-
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/)
-
----
-
-### Claude users’ biggest request is AI safety
+### Nvidia reportedly pauses AI chip shipments to China
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-Claude用户最强烈需求是AI安全。TechCrunch报道，用户呼吁加强AI伦理和安全保障，以避免潜在风险。
+Nvidia暂停向中国运送AI芯片，具体原因及影响尚不明确。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/)
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/)
 
 ---
 
-### There’s more to the AI viking slop that’s circulating the internet
+### Freebuff raises $15M as it bets ads can pay for free AI tools
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-互联网上流传的AI维京垃圾内容背后，隐藏着复杂的技术和伦理问题。TechCrunch深入解析。
+Freebuff融资1500万美元，押注广告收入可支持免费AI工具发展。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/)
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/)
 
 ---
 
-### Researchers found that video games like Tetris can hinder AI cyberattacks
+### UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-研究人员发现，类似俄罗斯方块的游戏可干扰AI网络攻击。TechCrunch报道，这一发现有助于提升网络安全。
+英国竞争与市场管理局（CMA）要求WhatsApp在阻止Instinct后，允许其他AI代理接入。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/)
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/)
 
 ---
 
-### Google may have paused its work with data labeling startup Mercor
+### Claude now lets you create widgets on iOS and Android
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-谷歌可能已暂停与数据标注初创公司Mercor的合作。
+Claude扩展iOS和Android应用功能，新增创建小部件功能。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/)
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/)
 
 ---
 
-### 不抽帧、不上云，如何让多模态大模型实时看懂视频？
+### Neuralwatt says it can double inference capacity without new power plants — here’s how
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
+
+Neuralwatt技术可实现推理容量翻倍，无需新建发电厂。
+
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/)
+
+---
+
+### 把 AI 塞进原有的研发流程，就能提效吗？
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
 
-探讨多模态大模型如何实时处理视频，实现不抽帧、不上云的解决方案。
+将AI融入研发流程是否能提升效率，业界存在争议。专家指出，需考虑AI与现有流程的适配性。
 
-**来源：** [InfoQ](https://www.infoq.cn/article/WSolFmmYpsRoNhxjjFqw)
-
----
-
-### 谷歌开源 ABFS，助力大型 Git 仓库加速开发
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
-
-谷歌开源ABFS，优化大型Git仓库性能，助力开发加速。
-
-**来源：** [InfoQ](https://www.infoq.cn/article/lsr2E99zlKesegS5Lgzo)
+**来源：** [InfoQ](https://www.infoq.cn/video/DbgS3J3XRVmAxu1wYUjm)
 
 ---
 
-### Think Tasks, Not Tokens：重新思考 Agent 时代的云计算
+### AI 开始挑战密码学，互联网迎来一场大规模加密迁移
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
 
-重新思考云计算在Agent时代的发展，InfoQ提出“Think Tasks, Not Tokens”理念，强调以任务为中心，而非单一token，推动云计算技术革新。
+AI技术对密码学发起挑战，推动互联网加密技术大规模升级。
 
-**来源：** [InfoQ](https://www.infoq.cn/article/lfD7RfLSYeh12eFzVFb1)
+**来源：** [InfoQ](https://www.infoq.cn/article/kavbB2tdUUft7sVdJcKF)
+
+---
+
+### OpenAI 突然发布 Skydive！Altman 对标初代 iPhone，这次要改变人类使用电脑的方式
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
+
+OpenAI发布Skydive，Altman对标初代iPhone，旨在改变人类使用电脑的方式。
+
+**来源：** [InfoQ](https://www.infoq.cn/article/NzbQCorNht49SWT6gh4s)
 
 ---
 
