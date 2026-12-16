@@ -9,90 +9,90 @@ description: 追踪AI领域最新动态，了解前沿技术与行业趋势
 
 <div style="margin: 20px 0; padding: 12px 16px; background: #fff3e0; border-radius: 8px; font-size: 13px; color: #f57c00; display: inline-flex; align-items: center; gap: 8px;">
   <span>⏰</span>
-  <span>每日早7点自动更新 | 最近更新：2026年12月15日 07:00</span>
+  <span>每日早7点自动更新 | 最近更新：2026年12月16日 07:00</span>
 </div>
 
 ---
 
-## 2026年12月15
+## 2026年12月16
 
-### Nvidia reportedly pauses AI chip shipments to China
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
-
-Nvidia暂停向中国运送AI芯片，具体原因及影响尚不明确。
-
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/)
-
----
-
-### Freebuff raises $15M as it bets ads can pay for free AI tools
+### Meta brings Muse to India after forcing Instinct off WhatsApp
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-Freebuff融资1500万美元，押注广告收入可支持免费AI工具发展。
+Meta将Muse引入印度，同时将Instinct从WhatsApp中移除。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/15/freebuff-raises-15m-as-it-bets-ads-can-pay-for-free-ai-tools/)
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/)
 
 ---
 
-### UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct
+### Allstate finally admits massive tech outage was caused by AI-driven cyberattacks
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-英国竞争与市场管理局（CMA）要求WhatsApp在阻止Instinct后，允许其他AI代理接入。
+美国保险公司Allstate承认，其大规模技术故障由AI驱动的网络攻击导致。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/)
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/)
 
 ---
 
-### Claude now lets you create widgets on iOS and Android
+### Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-Claude扩展iOS和Android应用功能，新增创建小部件功能。
+OpenAI的安全审计公司Goodfire完成2亿美元融资，估值达21亿美元。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/)
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/)
 
 ---
 
-### Neuralwatt says it can double inference capacity without new power plants — here’s how
+### Nvidia is latest to challenge Jev with its first open weight decision model
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-Neuralwatt技术可实现推理容量翻倍，无需新建发电厂。
+Nvidia发布首个开放权重决策模型，挑战Jev，进一步推动AI领域发展。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/15/neuralwatt-says-it-can-double-inference-capacity-without-new-power-plants-heres-how/)
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/)
 
 ---
 
-### 把 AI 塞进原有的研发流程，就能提效吗？
+### A new kind of cyberattack is targeting coding agents
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
+
+新型网络攻击针对编码代理，TechCrunch报道。攻击者利用编码代理漏洞，企图窃取和篡改代码。
+
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/)
+
+---
+
+### 从 AI IDE 到 Agentic 工程系统，Kiro 如何拓展软件开发的边界？
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
 
-将AI融入研发流程是否能提升效率，业界存在争议。专家指出，需考虑AI与现有流程的适配性。
+Kiro通过AI IDE和Agentic工程系统，拓展软件开发边界，实现智能化、自动化开发。
 
-**来源：** [InfoQ](https://www.infoq.cn/video/DbgS3J3XRVmAxu1wYUjm)
-
----
-
-### AI 开始挑战密码学，互联网迎来一场大规模加密迁移
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
-
-AI技术对密码学发起挑战，推动互联网加密技术大规模升级。
-
-**来源：** [InfoQ](https://www.infoq.cn/article/kavbB2tdUUft7sVdJcKF)
+**来源：** [InfoQ](https://www.infoq.cn/article/vOkNcFG8lbkdHfploH26)
 
 ---
 
-### OpenAI 突然发布 Skydive！Altman 对标初代 iPhone，这次要改变人类使用电脑的方式
+### 亚马逊推出 Ergo：一款 1.1 万亿参数开放权重智能体模型
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
 
-OpenAI发布Skydive，Altman对标初代iPhone，旨在改变人类使用电脑的方式。
+亚马逊发布Ergo，1.1万亿参数开放权重智能体模型，旨在提升智能体性能。
 
-**来源：** [InfoQ](https://www.infoq.cn/article/NzbQCorNht49SWT6gh4s)
+**来源：** [InfoQ](https://www.infoq.cn/article/1tifluuQ7KWJxlm9WEqs)
+
+---
+
+### System-1 模型如何炼成：LingDT-Decision 的后训练实践｜AICon北京
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
+
+AICon北京上，LingDT-Decision后训练实践揭秘System-1模型炼成过程，探索模型优化与部署。
+
+**来源：** [InfoQ](https://www.infoq.cn/article/ImCeztmy0K1yEOMiTWwi)
 
 ---
 
