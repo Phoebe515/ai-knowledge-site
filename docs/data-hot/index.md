@@ -9,30 +9,40 @@ description: 盘点全网最新数据方向AI应用热点，涵盖数据分析�
 
 <div style="margin: 20px 0; padding: 12px 16px; background: #e3f2fd; border-radius: 8px; font-size: 13px; color: #1976d2; display: inline-flex; align-items: center; gap: 8px;">
   <span>⏰</span>
-  <span>每日更新两次（早9点、下午14点）| 最近更新：2026年12月16日 14:00</span>
+  <span>每日更新两次（早9点、下午14点）| 最近更新：2026年12月17日 09:00</span>
 </div>
 
 ---
 
-## 2026年12月16
+## 2026年12月17
 
-### MetLife confirms data breach after November cyberattack
+### Fintech VC Ribbit Capital eyes $1.5B across 3 new funds
 
 <span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-美国保险公司MetLife确认在11月遭受网络攻击后发生数据泄露，涉及客户敏感信息。
+Ribbit Capital计划通过3只新基金筹集15亿美元，专注于Fintech和AI领域投资。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/)
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/)
 
 ---
 
-### AI is infiltrating IVF. We don’t know if it’s actually helping.
+### Moonshots, money, and the minds behind Silicon Valley’s biggest bets: StrictlyVC at Google X
 
-<span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 MIT Tech Review</span>
+<span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-AI技术正渗透辅助生殖领域，但其对IVF的实际效果尚不明确。
+TechCrunch报道，StrictlyVC在Google X探讨硅谷最大赌注，聚焦数据AI领域的创新和资金流向。
 
-**来源：** [MIT Tech Review](https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/)
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/16/moonshots-money-and-the-minds-behind-silicon-valleys-biggest-bets-strictlyvc-at-google-x/)
+
+---
+
+### North Korean hackers stole a record $7.4B in cryptocurrency in 2026
+
+<span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
+
+2026年，朝鲜黑客盗取了74亿美元加密货币，数据AI技术助力追踪与防范。
+
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026/)
 
 ---
 
