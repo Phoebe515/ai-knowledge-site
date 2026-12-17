@@ -9,90 +9,90 @@ description: 追踪AI领域最新动态，了解前沿技术与行业趋势
 
 <div style="margin: 20px 0; padding: 12px 16px; background: #fff3e0; border-radius: 8px; font-size: 13px; color: #f57c00; display: inline-flex; align-items: center; gap: 8px;">
   <span>⏰</span>
-  <span>每日早7点自动更新 | 最近更新：2026年12月16日 07:00</span>
+  <span>每日早7点自动更新 | 最近更新：2026年12月17日 07:00</span>
 </div>
 
 ---
 
-## 2026年12月16
+## 2026年12月17
 
-### Meta brings Muse to India after forcing Instinct off WhatsApp
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
-
-Meta将Muse引入印度，同时将Instinct从WhatsApp中移除。
-
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/)
-
----
-
-### Allstate finally admits massive tech outage was caused by AI-driven cyberattacks
+### Meta’s Muse can now make images and videos, so brace for holiday AI slop
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-美国保险公司Allstate承认，其大规模技术故障由AI驱动的网络攻击导致。
+Meta的Muse AI功能新增图像和视频生成，预计假日市场将迎来AI生成内容的激增。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/)
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/)
 
 ---
 
-### Goodfire, one of OpenAI’s safety auditors, raises $200M at $2.1B valuation
+### Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-OpenAI的安全审计公司Goodfire完成2亿美元融资，估值达21亿美元。
+前AI研究员指控OpenAI和Anthropic为保持竞争力而放宽安全标准。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/)
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/)
 
 ---
 
-### Nvidia is latest to challenge Jev with its first open weight decision model
+### Google launches Titanium, its first dedicated frontier cyber model
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-Nvidia发布首个开放权重决策模型，挑战Jev，进一步推动AI领域发展。
+谷歌发布Titanium，首个针对前沿领域的专用网络安全模型。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/)
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/)
 
 ---
 
-### A new kind of cyberattack is targeting coding agents
+### State AGs say they don’t need new laws to rein in frontier AI
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-新型网络攻击针对编码代理，TechCrunch报道。攻击者利用编码代理漏洞，企图窃取和篡改代码。
+美国州检察长表示无需新法律即可监管前沿人工智能。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/)
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/)
 
 ---
 
-### 从 AI IDE 到 Agentic 工程系统，Kiro 如何拓展软件开发的边界？
+### The unfolding Jensen Huang scandal: a timeline
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
+
+NVIDIA创始人黄仁勋涉嫌丑闻，TechCrunch发布时间线报道，揭露事件发展过程。
+
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/)
+
+---
+
+### 24岁伯克利退学，三年干出50亿美元独角兽！他预言：大模型每发一次，软件就得重写一次
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
 
-Kiro通过AI IDE和Agentic工程系统，拓展软件开发边界，实现智能化、自动化开发。
+24岁伯克利退学创业者三年打造50亿独角兽，预言大模型更新将重塑软件行业。
 
-**来源：** [InfoQ](https://www.infoq.cn/article/vOkNcFG8lbkdHfploH26)
-
----
-
-### 亚马逊推出 Ergo：一款 1.1 万亿参数开放权重智能体模型
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
-
-亚马逊发布Ergo，1.1万亿参数开放权重智能体模型，旨在提升智能体性能。
-
-**来源：** [InfoQ](https://www.infoq.cn/article/1tifluuQ7KWJxlm9WEqs)
+**来源：** [InfoQ](https://www.infoq.cn/article/S7QYrA9RNPsuSECMdtU5)
 
 ---
 
-### System-1 模型如何炼成：LingDT-Decision 的后训练实践｜AICon北京
+### OpenAI 自曝内部也被 AI Slop 困扰：如果人类跟不上 AI，就该放慢研发速度
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
 
-AICon北京上，LingDT-Decision后训练实践揭秘System-1模型炼成过程，探索模型优化与部署。
+OpenAI承认内部也受AI Slop影响，呼吁若人类无法跟上AI发展，应放慢研发速度。
 
-**来源：** [InfoQ](https://www.infoq.cn/article/ImCeztmy0K1yEOMiTWwi)
+**来源：** [InfoQ](https://www.infoq.cn/article/scASN6cZexLkNxRUCcyc)
+
+---
+
+### 4.3 万个 Agent 同时开工：Anthropic 用八个月内部数据，给出“智能体规模化”第一份定量答案
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
+
+Anthropic发布“智能体规模化”第一份定量答案，基于八个月内部数据，4.3万个Agent同时开工，揭示智能体规模化关键指标。
+
+**来源：** [InfoQ](https://www.infoq.cn/article/INmb8ZohQKDDrtoMf9Bk)
 
 ---
 
