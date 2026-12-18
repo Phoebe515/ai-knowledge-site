@@ -9,7 +9,7 @@ description: 盘点全网最新数据方向AI应用热点，涵盖数据分析�
 
 <div style="margin: 20px 0; padding: 12px 16px; background: #e3f2fd; border-radius: 8px; font-size: 13px; color: #1976d2; display: inline-flex; align-items: center; gap: 8px;">
   <span>⏰</span>
-  <span>每日更新两次（早9点、下午14点）| 最近更新：2026年12月18日 09:00</span>
+  <span>每日更新两次（早9点、下午14点）| 最近更新：2026年12月18日 14:00</span>
 </div>
 
 ---
@@ -20,7 +20,7 @@ description: 盘点全网最新数据方向AI应用热点，涵盖数据分析�
 
 <span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-印度深科技雄心与风险投资风险偏好相冲突，数据AI领域发展面临挑战。
+印度深科技雄心遭遇风险投资家风险偏好局限，数据AI等领域受影响。
 
 **来源：** [TechCrunch](https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/)
 
@@ -30,9 +30,29 @@ description: 盘点全网最新数据方向AI应用热点，涵盖数据分析�
 
 <span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-Autofac计划通过自动化技术将小型管道业务规模化，利用数据AI优化生产流程，提升效率。
+Autofac有望通过自动化技术推动小型管道行业变革，利用数据AI实现高效生产管理。
 
 **来源：** [TechCrunch](https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/)
+
+---
+
+### 49.43 分登顶 BIRD-Interact，openJiuwen DataSwarm 如何让 AI 读懂企业数据？
+
+<span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
+
+openJiuwen DataSwarm在BIRD-Interact竞赛中以49.43分夺冠，展示AI解读企业数据能力，助力数据AI领域发展。
+
+**来源：** [InfoQ](https://www.infoq.cn/article/9l0UJw58NipkLM7vjAMU)
+
+---
+
+### Why people aren’t always onboard with longevity research
+
+<span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 MIT Tech Review</span>
+
+MIT Tech Review指出，尽管数据AI在长寿研究中发挥重要作用，但公众对延长寿命的研究态度不一，担忧伦理和资源分配问题。
+
+**来源：** [MIT Tech Review](https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/)
 
 ---
 
@@ -40,7 +60,7 @@ Autofac计划通过自动化技术将小型管道业务规模化，利用数据A
 
 <span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 MIT Tech Review</span>
 
-MIT Tech Review报道，一对夫妇试图颠覆长寿研究中的负面形象，利用数据AI技术探索长寿之道。
+MIT Tech Review报道，一对夫妇挑战长寿研究中的传统观念，运用数据AI技术探索新的长寿途径。
 
 **来源：** [MIT Tech Review](https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/)
 
