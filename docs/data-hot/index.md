@@ -9,40 +9,40 @@ description: 盘点全网最新数据方向AI应用热点，涵盖数据分析�
 
 <div style="margin: 20px 0; padding: 12px 16px; background: #e3f2fd; border-radius: 8px; font-size: 13px; color: #1976d2; display: inline-flex; align-items: center; gap: 8px;">
   <span>⏰</span>
-  <span>每日更新两次（早9点、下午14点）| 最近更新：2026年12月17日 14:00</span>
+  <span>每日更新两次（早9点、下午14点）| 最近更新：2026年12月18日 09:00</span>
 </div>
 
 ---
 
-## 2026年12月17
+## 2026年12月18
 
-### Fintech VC Ribbit Capital eyes $1.5B across 3 new funds
+### India’s deep tech ambitions collide with its VCs’ risk appetite
 
 <span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-Ribbit Capital计划设立3只新基金，规模达15亿美元，专注于Fintech和AI领域投资。
+印度深科技雄心与风险投资风险偏好相冲突，数据AI领域发展面临挑战。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/)
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/)
 
 ---
 
-### Moonshots, money, and the minds behind Silicon Valley’s biggest bets: StrictlyVC at Google X
+### Small pipes could be a big business—if Autofac can automate it
 
 <span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-TechCrunch报道，StrictlyVC在Google X探讨硅谷最大赌注背后的Moonshots、资金和人才，聚焦数据AI等前沿科技发展。
+Autofac计划通过自动化技术将小型管道业务规模化，利用数据AI优化生产流程，提升效率。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/16/moonshots-money-and-the-minds-behind-silicon-valleys-biggest-bets-strictlyvc-at-google-x/)
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/)
 
 ---
 
-### North Korean hackers stole a record $7.4B in cryptocurrency in 2026
+### Longevity seekers are usually the bad guys. One couple wants to flip the script.
 
-<span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
+<span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 MIT Tech Review</span>
 
-2026年，朝鲜黑客窃取加密货币达74亿美元，AI技术或助防范此类犯罪。
+MIT Tech Review报道，一对夫妇试图颠覆长寿研究中的负面形象，利用数据AI技术探索长寿之道。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026/)
+**来源：** [MIT Tech Review](https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/)
 
 ---
 
