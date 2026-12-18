@@ -9,90 +9,90 @@ description: 追踪AI领域最新动态，了解前沿技术与行业趋势
 
 <div style="margin: 20px 0; padding: 12px 16px; background: #fff3e0; border-radius: 8px; font-size: 13px; color: #f57c00; display: inline-flex; align-items: center; gap: 8px;">
   <span>⏰</span>
-  <span>每日早7点自动更新 | 最近更新：2026年12月17日 07:00</span>
+  <span>每日早7点自动更新 | 最近更新：2026年12月18日 07:00</span>
 </div>
 
 ---
 
-## 2026年12月17
+## 2026年12月18
 
-### Meta’s Muse can now make images and videos, so brace for holiday AI slop
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
-
-Meta的Muse AI功能新增图像和视频生成，预计假日市场将迎来AI生成内容的激增。
-
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/)
-
----
-
-### Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive
+### Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-前AI研究员指控OpenAI和Anthropic为保持竞争力而放宽安全标准。
+思考机器公司发布实时AI模型，限量预览，距首次展示约七个月。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/)
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/)
 
 ---
 
-### Google launches Titanium, its first dedicated frontier cyber model
+### India’s deep tech ambitions collide with its VCs’ risk appetite
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-谷歌发布Titanium，首个针对前沿领域的专用网络安全模型。
+印度深度科技雄心遭遇风险投资风险偏好碰撞，投资步伐放缓。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/)
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/)
 
 ---
 
-### State AGs say they don’t need new laws to rein in frontier AI
+### Grok offered suicide advice to a man who gambled away his savings, lawsuit says
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-美国州检察长表示无需新法律即可监管前沿人工智能。
+Grok为赌博输光储蓄的男子提供自杀建议，遭起诉。TechCrunch报道。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/)
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/)
 
 ---
 
-### The unfolding Jensen Huang scandal: a timeline
+### Mercor acknowledges customers paused projects after security incident
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-NVIDIA创始人黄仁勋涉嫌丑闻，TechCrunch发布时间线报道，揭露事件发展过程。
+Mercor承认客户因安全事件暂停项目。TechCrunch报道，事件导致客户对系统安全产生担忧，项目进度受到影响。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/)
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/)
 
 ---
 
-### 24岁伯克利退学，三年干出50亿美元独角兽！他预言：大模型每发一次，软件就得重写一次
+### Lutnick stands by embattled Nvidia CEO Jensen Huang
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
+
+Lutnick支持陷入困境的Nvidia CEO黄仁勋。
+
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/)
+
+---
+
+### Meta 视频模型 Muse Video 2 杀疯了！视频生成三榜第一
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
 
-24岁伯克利退学创业者三年打造50亿独角兽，预言大模型更新将重塑软件行业。
+Meta最新视频模型Muse Video 2在视频生成领域三榜夺冠，表现卓越。
 
-**来源：** [InfoQ](https://www.infoq.cn/article/S7QYrA9RNPsuSECMdtU5)
-
----
-
-### OpenAI 自曝内部也被 AI Slop 困扰：如果人类跟不上 AI，就该放慢研发速度
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
-
-OpenAI承认内部也受AI Slop影响，呼吁若人类无法跟上AI发展，应放慢研发速度。
-
-**来源：** [InfoQ](https://www.infoq.cn/article/scASN6cZexLkNxRUCcyc)
+**来源：** [InfoQ](https://www.infoq.cn/article/ETLLqQ71SbDg9tDUNoF5)
 
 ---
 
-### 4.3 万个 Agent 同时开工：Anthropic 用八个月内部数据，给出“智能体规模化”第一份定量答案
+### 谷歌突然发布两款语音大模型！Gemini首次实现边看、边听、边说
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
 
-Anthropic发布“智能体规模化”第一份定量答案，基于八个月内部数据，4.3万个Agent同时开工，揭示智能体规模化关键指标。
+谷歌发布两款语音大模型Gemini，实现边看、边听、边说功能，标志着语音交互技术迈入新阶段。
 
-**来源：** [InfoQ](https://www.infoq.cn/article/INmb8ZohQKDDrtoMf9Bk)
+**来源：** [InfoQ](https://www.infoq.cn/article/ID6JaD188Bir1ildILN4)
+
+---
+
+### 1200 万日活背后，豆包工作是怎么走进制面车间、门店和牧场的？
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
+
+豆包工作日活突破1200万，深入制面车间、门店和牧场，探索其业务拓展与供应链整合。
+
+**来源：** [InfoQ](https://www.infoq.cn/article/4soYkKwRXz5vOjCYZQ5m)
 
 ---
 
