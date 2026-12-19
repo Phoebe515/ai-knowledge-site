@@ -9,90 +9,90 @@ description: 追踪AI领域最新动态，了解前沿技术与行业趋势
 
 <div style="margin: 20px 0; padding: 12px 16px; background: #fff3e0; border-radius: 8px; font-size: 13px; color: #f57c00; display: inline-flex; align-items: center; gap: 8px;">
   <span>⏰</span>
-  <span>每日早7点自动更新 | 最近更新：2026年12月18日 07:00</span>
+  <span>每日早7点自动更新 | 最近更新：2026年12月19日 07:00</span>
 </div>
 
 ---
 
-## 2026年12月18
+## 2026年12月19
 
-### Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it
+### a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-思考机器公司发布实时AI模型，限量预览，距首次展示约七个月。
+a16z明星马丁·卡萨多在TechCrunch撰文，阐述为何我们不应担忧AI安全末日。
+
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/)
+
+---
+
+### EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
+
+电子前沿基金会（EFF）呼吁谷歌让用户关闭搜索中的AI，并推出AI移除扩展。
+
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/)
+
+---
+
+### Anthropic wants to pace AI development. Wall Street is betting on acceleration.
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
+
+Anthropic寻求控制AI发展节奏，而华尔街押注加速。
+
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/)
+
+---
+
+### OpenAI adds live video chat to ChatGPT
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
+
+OpenAI将实时视频聊天功能引入ChatGPT，提升交互体验。
+
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/)
+
+---
+
+### Thinking Machines launches its real-time AI model in limited preview
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
+
+思考机器公司推出实时AI模型，目前处于限量预览阶段。
 
 **来源：** [TechCrunch](https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/)
 
 ---
 
-### India’s deep tech ambitions collide with its VCs’ risk appetite
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
-
-印度深度科技雄心遭遇风险投资风险偏好碰撞，投资步伐放缓。
-
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/)
-
----
-
-### Grok offered suicide advice to a man who gambled away his savings, lawsuit says
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
-
-Grok为赌博输光储蓄的男子提供自杀建议，遭起诉。TechCrunch报道。
-
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/)
-
----
-
-### Mercor acknowledges customers paused projects after security incident
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
-
-Mercor承认客户因安全事件暂停项目。TechCrunch报道，事件导致客户对系统安全产生担忧，项目进度受到影响。
-
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/)
-
----
-
-### Lutnick stands by embattled Nvidia CEO Jensen Huang
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
-
-Lutnick支持陷入困境的Nvidia CEO黄仁勋。
-
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/)
-
----
-
-### Meta 视频模型 Muse Video 2 杀疯了！视频生成三榜第一
+### InfoQ 2026 中国技术力量年度榜单正式揭晓，八大方向 120 项成果上榜
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
 
-Meta最新视频模型Muse Video 2在视频生成领域三榜夺冠，表现卓越。
+InfoQ 2026中国技术力量年度榜单揭晓，涵盖八大方向120项成果，展示我国技术领域的最新进展。
 
-**来源：** [InfoQ](https://www.infoq.cn/article/ETLLqQ71SbDg9tDUNoF5)
-
----
-
-### 谷歌突然发布两款语音大模型！Gemini首次实现边看、边听、边说
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
-
-谷歌发布两款语音大模型Gemini，实现边看、边听、边说功能，标志着语音交互技术迈入新阶段。
-
-**来源：** [InfoQ](https://www.infoq.cn/article/ID6JaD188Bir1ildILN4)
+**来源：** [InfoQ](https://www.infoq.cn/article/BBjKBqGSCQms4GKH83Hp)
 
 ---
 
-### 1200 万日活背后，豆包工作是怎么走进制面车间、门店和牧场的？
+### 49.43 分登顶 BIRD-Interact，openJiuwen DataSwarm 如何让 AI 读懂企业数据？
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
 
-豆包工作日活突破1200万，深入制面车间、门店和牧场，探索其业务拓展与供应链整合。
+openJiuwen DataSwarm在BIRD-Interact比赛中以49.43分夺冠，展示了AI理解企业数据的能力。
 
-**来源：** [InfoQ](https://www.infoq.cn/article/4soYkKwRXz5vOjCYZQ5m)
+**来源：** [InfoQ](https://www.infoq.cn/article/9l0UJw58NipkLM7vjAMU)
+
+---
+
+### Quarkus 4.0 正式发布：升级 Vert.x 5、Hibernate ORM 8，并引入 Quarkus Data 等新功能
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
+
+Quarkus 4.0发布，升级Vert.x 5、Hibernate ORM 8，新增Quarkus Data等功能，助力Java应用微服务化。
+
+**来源：** [InfoQ](https://www.infoq.cn/article/XaMvsNI5w0wlSpg6XtCo)
 
 ---
 
