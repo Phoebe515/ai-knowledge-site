@@ -9,18 +9,18 @@ description: 盘点全网最新数据方向AI应用热点，涵盖数据分析�
 
 <div style="margin: 20px 0; padding: 12px 16px; background: #e3f2fd; border-radius: 8px; font-size: 13px; color: #1976d2; display: inline-flex; align-items: center; gap: 8px;">
   <span>⏰</span>
-  <span>每日更新两次（早9点、下午14点）| 最近更新：2026年12月19日 14:00</span>
+  <span>每日更新两次（早9点、下午14点）| 最近更新：2026年12月20日 09:00</span>
 </div>
 
 ---
 
-## 2026年12月19
+## 2026年12月20
 
 ### What Colossal didn’t say about its dire wolves
 
 <span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-Colossal公司未公开其生物技术项目“dire wolves”的详细数据，引发行业关注。该项目涉及数据AI在生物领域的应用。
+TechCrunch报道，Colossal公司关于其基因编辑技术的应用未提及潜在风险，引发数据AI伦理关注。
 
 **来源：** [TechCrunch](https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/)
 
@@ -30,7 +30,7 @@ Colossal公司未公开其生物技术项目“dire wolves”的详细数据，�
 
 <span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-AdvancedMD因安全担忧，暂停65,000家医疗机构使用的数据AI软件服务。
+AdvancedMD因“安全担忧”关闭65,000家医疗机构使用的医疗软件，涉及数据AI安全。
 
 **来源：** [TechCrunch](https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/)
 
@@ -40,19 +40,9 @@ AdvancedMD因安全担忧，暂停65,000家医疗机构使用的数据AI软件�
 
 <span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-印度深科技雄心遭遇风险投资风险偏好限制，数据AI等领域投资受影响。
+印度深科技雄心遭遇风险投资风险偏好碰撞，数据AI领域发展面临挑战。
 
 **来源：** [TechCrunch](https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/)
-
----
-
-### Small pipes could be a big business — if Autofac can automate it
-
-<span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
-
-Autofac计划利用数据AI技术自动化小型管道业务，有望开启新市场。
-
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/)
 
 ---
 
@@ -60,7 +50,7 @@ Autofac计划利用数据AI技术自动化小型管道业务，有望开启新�
 
 <span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
 
-openJiuwen DataSwarm在BIRD-Interact评测中取得49.43分登顶，通过创新技术让AI更懂企业数据。
+openJiuwen DataSwarm 在 BIRD-Interact 比赛中以 49.43 分登顶，展示了其让 AI 读懂企业数据的能力。
 
 **来源：** [InfoQ](https://www.infoq.cn/article/9l0UJw58NipkLM7vjAMU)
 
@@ -70,7 +60,7 @@ openJiuwen DataSwarm在BIRD-Interact评测中取得49.43分登顶，通过创新
 
 <span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 MIT Tech Review</span>
 
-MIT Tech Review报道，尽管数据AI在长寿研究中发挥重要作用，但人们对其接受度不一，担忧伦理与资源分配问题。
+MIT Tech Review指出，尽管数据AI在长寿研究中发挥重要作用，但公众对延长寿命的研究存在疑虑。
 
 **来源：** [MIT Tech Review](https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/)
 
@@ -80,7 +70,7 @@ MIT Tech Review报道，尽管数据AI在长寿研究中发挥重要作用，但
 
 <span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 MIT Tech Review</span>
 
-MIT Tech Review报道，一对夫妇挑战长寿研究中的负面形象，利用数据AI技术探索健康长寿之道。
+MIT Tech Review报道，一对夫妇欲颠覆长寿研究领域，运用数据AI技术探索健康老龄化。
 
 **来源：** [MIT Tech Review](https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/)
 
