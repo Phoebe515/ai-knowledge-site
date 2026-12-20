@@ -9,18 +9,38 @@ description: 追踪AI领域最新动态，了解前沿技术与行业趋势
 
 <div style="margin: 20px 0; padding: 12px 16px; background: #fff3e0; border-radius: 8px; font-size: 13px; color: #f57c00; display: inline-flex; align-items: center; gap: 8px;">
   <span>⏰</span>
-  <span>每日早7点自动更新 | 最近更新：2026年12月19日 07:00</span>
+  <span>每日早7点自动更新 | 最近更新：2026年12月20日 07:00</span>
 </div>
 
 ---
 
-## 2026年12月19
+## 2026年12月20
+
+### FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
+
+FAA内部人士透露，人工智能在航空交通管理中的应用导致空管人员感到困惑和沮丧。
+
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/)
+
+---
+
+### Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
+
+Anthropic限制AI研究引发安全与竞争策略争议。TechCrunch报道，此举或为安全考量，亦或意图削弱竞争对手。
+
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/)
+
+---
 
 ### a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-a16z明星马丁·卡萨多在TechCrunch撰文，阐述为何我们不应担忧AI安全末日。
+知名投资人Martin Casado在TechCrunch发表观点，呼吁不要担忧AI安全末日，强调人工智能安全是可控的。
 
 **来源：** [TechCrunch](https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/)
 
@@ -30,7 +50,7 @@ a16z明星马丁·卡萨多在TechCrunch撰文，阐述为何我们不应担忧A
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-电子前沿基金会（EFF）呼吁谷歌让用户关闭搜索中的AI，并推出AI移除扩展。
+电子前沿基金会（EFF）呼吁谷歌让用户在搜索中关闭AI，并推出AI移除扩展。
 
 **来源：** [TechCrunch](https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/)
 
@@ -40,59 +60,39 @@ a16z明星马丁·卡萨多在TechCrunch撰文，阐述为何我们不应担忧A
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-Anthropic寻求控制AI发展节奏，而华尔街押注加速。
+Anthropic希望控制AI发展速度，但华尔街却押注加速。
 
 **来源：** [TechCrunch](https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/)
 
 ---
 
-### OpenAI adds live video chat to ChatGPT
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
-
-OpenAI将实时视频聊天功能引入ChatGPT，提升交互体验。
-
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/)
-
----
-
-### Thinking Machines launches its real-time AI model in limited preview
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
-
-思考机器公司推出实时AI模型，目前处于限量预览阶段。
-
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/)
-
----
-
-### InfoQ 2026 中国技术力量年度榜单正式揭晓，八大方向 120 项成果上榜
+### 医疗健康与生命科学领域 Agentic AI 供应商评估的 13 项战略考量 ｜ 技术趋势
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
 
-InfoQ 2026中国技术力量年度榜单揭晓，涵盖八大方向120项成果，展示我国技术领域的最新进展。
+评估Agentic AI在医疗健康与生命科学领域的供应商时，需考虑13项战略因素，以把握技术趋势。
 
-**来源：** [InfoQ](https://www.infoq.cn/article/BBjKBqGSCQms4GKH83Hp)
-
----
-
-### 49.43 分登顶 BIRD-Interact，openJiuwen DataSwarm 如何让 AI 读懂企业数据？
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
-
-openJiuwen DataSwarm在BIRD-Interact比赛中以49.43分夺冠，展示了AI理解企业数据的能力。
-
-**来源：** [InfoQ](https://www.infoq.cn/article/9l0UJw58NipkLM7vjAMU)
+**来源：** [InfoQ](https://www.infoq.cn/article/Zp9qNuFgHAv1DtmMpgqS)
 
 ---
 
-### Quarkus 4.0 正式发布：升级 Vert.x 5、Hibernate ORM 8，并引入 Quarkus Data 等新功能
+### 从 AI 试点到财务价值：Expedition 2026 带给财务领导者的启示 ｜ 技术趋势
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
 
-Quarkus 4.0发布，升级Vert.x 5、Hibernate ORM 8，新增Quarkus Data等功能，助力Java应用微服务化。
+Expedition 2026展示AI在财务领域的应用，为财务领导者提供宝贵启示，推动技术趋势发展。
 
-**来源：** [InfoQ](https://www.infoq.cn/article/XaMvsNI5w0wlSpg6XtCo)
+**来源：** [InfoQ](https://www.infoq.cn/article/GZzWNvLRwq5y0L503Id1)
+
+---
+
+### 打造青创第一城 建设人才新高地——2026浦东国际人才港论坛举行
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
+
+2026浦东国际人才港论坛成功举办，聚焦打造青创第一城和人才新高地，推动区域人才发展。
+
+**来源：** [InfoQ](https://www.infoq.cn/article/aVJc0G2xsrbPWMd15OuV)
 
 ---
 
