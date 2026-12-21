@@ -9,18 +9,28 @@ description: 盘点全网最新数据方向AI应用热点，涵盖数据分析�
 
 <div style="margin: 20px 0; padding: 12px 16px; background: #e3f2fd; border-radius: 8px; font-size: 13px; color: #1976d2; display: inline-flex; align-items: center; gap: 8px;">
   <span>⏰</span>
-  <span>每日更新两次（早9点、下午14点）| 最近更新：2026年12月20日 14:00</span>
+  <span>每日更新两次（早9点、下午14点）| 最近更新：2026年12月21日 09:00</span>
 </div>
 
 ---
 
-## 2026年12月20
+## 2026年12月21
+
+### TechCrunch Mobility: From a beer run to a driverless truck business
+
+<span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
+
+TechCrunch报道，一家从啤酒配送转型至无人驾驶卡车业务的初创公司，正利用数据AI技术优化物流效率。
+
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/)
+
+---
 
 ### What Colossal didn’t say about its dire wolves
 
 <span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-Colossal未提及其濒危狼计划，引发业界对其数据AI应用的疑虑。
+TechCrunch报道，Colossal未公开其濒临灭绝的狼种数据AI应用进展，引发行业关注。
 
 **来源：** [TechCrunch](https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/)
 
@@ -30,19 +40,9 @@ Colossal未提及其濒危狼计划，引发业界对其数据AI应用的疑虑�
 
 <span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-AdvancedMD因安全担忧关闭65,000医疗提供者使用的软件，涉及数据AI安全。
+AdvancedMD因安全担忧关闭65,000家医疗机构使用的医疗软件，涉及数据AI安全。
 
 **来源：** [TechCrunch](https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/)
-
----
-
-### India’s deep tech ambitions collide with its VCs’ risk appetite
-
-<span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
-
-印度深度科技雄心与风险投资风险偏好相冲突，数据AI领域发展面临挑战。
-
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/)
 
 ---
 
@@ -50,7 +50,7 @@ AdvancedMD因安全担忧关闭65,000医疗提供者使用的软件，涉及数�
 
 <span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
 
-openJiuwen DataSwarm在BIRD-Interact评测中以49.43分登顶，展示其让AI读懂企业数据的能力，助力企业数据智能应用。
+openJiuwen DataSwarm在BIRD-Interact评测中获49.43分登顶，通过创新技术让AI更懂企业数据，提升数据智能应用。
 
 **来源：** [InfoQ](https://www.infoq.cn/article/9l0UJw58NipkLM7vjAMU)
 
@@ -60,7 +60,7 @@ openJiuwen DataSwarm在BIRD-Interact评测中以49.43分登顶，展示其让AI�
 
 <span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 MIT Tech Review</span>
 
-MIT Tech Review发表文章指出，尽管数据AI技术在延长寿命研究中发挥重要作用，但公众对延长寿命的接受度仍存疑虑。
+MIT Tech Review报道，尽管数据AI在长寿研究中发挥重要作用，但公众对此类研究存在疑虑，担忧伦理与资源分配问题。
 
 **来源：** [MIT Tech Review](https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/)
 
@@ -70,7 +70,7 @@ MIT Tech Review发表文章指出，尽管数据AI技术在延长寿命研究中
 
 <span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 MIT Tech Review</span>
 
-MIT Tech Review报道，一对夫妇试图改变长寿追求者通常负面形象，利用数据AI技术探索长寿之道。
+MIT Tech Review报道，长寿追求者常被误解。一对夫妇尝试以数据AI技术扭转形象，倡导健康长寿。
 
 **来源：** [MIT Tech Review](https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/)
 
