@@ -9,90 +9,90 @@ description: 追踪AI领域最新动态，了解前沿技术与行业趋势
 
 <div style="margin: 20px 0; padding: 12px 16px; background: #fff3e0; border-radius: 8px; font-size: 13px; color: #f57c00; display: inline-flex; align-items: center; gap: 8px;">
   <span>⏰</span>
-  <span>每日早7点自动更新 | 最近更新：2026年12月20日 07:00</span>
+  <span>每日早7点自动更新 | 最近更新：2026年12月21日 07:00</span>
 </div>
 
 ---
 
-## 2026年12月20
+## 2026年12月21
 
-### FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
-
-FAA内部人士透露，人工智能在航空交通管理中的应用导致空管人员感到困惑和沮丧。
-
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/)
-
----
-
-### Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?
+### In India, astrology apps have overtaken dating apps, with a boost from AI
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-Anthropic限制AI研究引发安全与竞争策略争议。TechCrunch报道，此举或为安全考量，亦或意图削弱竞争对手。
+在印度，AI推动下，占星应用超越约会应用，成为最受欢迎的手机应用。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/)
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/)
 
 ---
 
-### a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse
+### ‘Dune’ director says ‘there’s no AI in the film’
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-知名投资人Martin Casado在TechCrunch发表观点，呼吁不要担忧AI安全末日，强调人工智能安全是可控的。
+《Dune》导演否认电影中使用AI技术。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/)
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/)
 
 ---
 
-### EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension
+### US Senate passes new chip export controls
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-电子前沿基金会（EFF）呼吁谷歌让用户在搜索中关闭AI，并推出AI移除扩展。
+美国参议院通过新的芯片出口管制法案，旨在限制关键技术的国际流动。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/)
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/)
 
 ---
 
-### Anthropic wants to pace AI development. Wall Street is betting on acceleration.
+### Timothée Chalamet closes SNL with a plea for AI guardrails
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-Anthropic希望控制AI发展速度，但华尔街却押注加速。
+演员Timothée Chalamet在SNL结束时呼吁设立AI监管机制，以防止技术滥用。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/)
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/)
 
 ---
 
-### 医疗健康与生命科学领域 Agentic AI 供应商评估的 13 项战略考量 ｜ 技术趋势
+### a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
+
+a16z投资合伙人Martin Casado在AI领域取得显著成就，正打造个人版“西部世界”。
+
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/)
+
+---
+
+### AICon 2026 北京站落幕：近 90 位嘉宾共探 AI Agent 规模化落地与工程边界
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
 
-评估Agentic AI在医疗健康与生命科学领域的供应商时，需考虑13项战略因素，以把握技术趋势。
+AICon 2026 北京站圆满结束，近90位嘉宾探讨AI Agent规模化落地与工程边界，共话AI发展新趋势。
 
-**来源：** [InfoQ](https://www.infoq.cn/article/Zp9qNuFgHAv1DtmMpgqS)
-
----
-
-### 从 AI 试点到财务价值：Expedition 2026 带给财务领导者的启示 ｜ 技术趋势
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
-
-Expedition 2026展示AI在财务领域的应用，为财务领导者提供宝贵启示，推动技术趋势发展。
-
-**来源：** [InfoQ](https://www.infoq.cn/article/GZzWNvLRwq5y0L503Id1)
+**来源：** [InfoQ](https://www.infoq.cn/article/KXiE4f3RDyxdaekZcblZ)
 
 ---
 
-### 打造青创第一城 建设人才新高地——2026浦东国际人才港论坛举行
+### Uber 通过模块化架构和隔离式集群重构广告市场
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
 
-2026浦东国际人才港论坛成功举办，聚焦打造青创第一城和人才新高地，推动区域人才发展。
+Uber通过模块化架构和隔离式集群重构广告市场，实现高效广告投放和精准定位。
 
-**来源：** [InfoQ](https://www.infoq.cn/article/aVJc0G2xsrbPWMd15OuV)
+**来源：** [InfoQ](https://www.infoq.cn/article/7QwoNFONhuBDGP4amrPW)
+
+---
+
+### e2e：利用你自己的 Claude Code 或 Codex 登录，经由 ACP 运行代理测试步骤
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
+
+e2e推出新功能，支持用户使用Claude Code或Codex登录，通过ACP运行代理测试步骤，提升测试效率。
+
+**来源：** [InfoQ](https://www.infoq.cn/article/l3IWvhwXkPbu5GHya80r)
 
 ---
 
