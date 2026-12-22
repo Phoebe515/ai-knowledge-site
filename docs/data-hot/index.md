@@ -9,18 +9,28 @@ description: 盘点全网最新数据方向AI应用热点，涵盖数据分析�
 
 <div style="margin: 20px 0; padding: 12px 16px; background: #e3f2fd; border-radius: 8px; font-size: 13px; color: #1976d2; display: inline-flex; align-items: center; gap: 8px;">
   <span>⏰</span>
-  <span>每日更新两次（早9点、下午14点）| 最近更新：2026年12月22日 09:00</span>
+  <span>每日更新两次（早9点、下午14点）| 最近更新：2026年12月22日 14:00</span>
 </div>
 
 ---
 
 ## 2026年12月22
 
+### The Download: The year’s worst tech and biology’s AI reckoning
+
+<span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 MIT Tech Review</span>
+
+MIT Tech Review发布年度最差科技和生物AI反思，聚焦数据AI领域挑战与困境。
+
+**来源：** [MIT Tech Review](https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/)
+
+---
+
 ### Why biologists sense an AI reckoning ahead
 
 <span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 MIT Tech Review</span>
 
-生物学家预见AI领域即将到来的变革，担忧数据AI技术可能带来伦理和生态挑战。
+生物学家担忧AI技术快速发展可能引发数据AI领域的未来挑战。
 
 **来源：** [MIT Tech Review](https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/)
 
@@ -30,7 +40,7 @@ description: 盘点全网最新数据方向AI应用热点，涵盖数据分析�
 
 <span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 MIT Tech Review</span>
 
-MIT Tech Review指出，尽管数据AI技术在长寿研究中有广泛应用，但公众对此类研究存在疑虑。
+MIT Tech Review指出，尽管数据AI在长寿研究中有巨大潜力，但公众对此存在担忧，主要担心隐私和数据安全问题。
 
 **来源：** [MIT Tech Review](https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/)
 
@@ -40,7 +50,7 @@ MIT Tech Review指出，尽管数据AI技术在长寿研究中有广泛应用，
 
 <span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 MIT Tech Review</span>
 
-MIT Tech Review报道，一对夫妇挑战长寿研究中的偏见，运用数据AI技术探索健康老龄化新路径。
+MIT Tech Review报道，一对夫妇挑战长寿者常被误解的刻板印象，利用数据AI技术探索长寿之道，旨在颠覆传统观念。
 
 **来源：** [MIT Tech Review](https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/)
 
