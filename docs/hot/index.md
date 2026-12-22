@@ -9,90 +9,90 @@ description: 追踪AI领域最新动态，了解前沿技术与行业趋势
 
 <div style="margin: 20px 0; padding: 12px 16px; background: #fff3e0; border-radius: 8px; font-size: 13px; color: #f57c00; display: inline-flex; align-items: center; gap: 8px;">
   <span>⏰</span>
-  <span>每日早7点自动更新 | 最近更新：2026年12月21日 07:00</span>
+  <span>每日早7点自动更新 | 最近更新：2026年12月22日 07:00</span>
 </div>
 
 ---
 
-## 2026年12月21
+## 2026年12月22
 
-### In India, astrology apps have overtaken dating apps, with a boost from AI
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
-
-在印度，AI推动下，占星应用超越约会应用，成为最受欢迎的手机应用。
-
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/)
-
----
-
-### ‘Dune’ director says ‘there’s no AI in the film’
+### Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-《Dune》导演否认电影中使用AI技术。
+微软CEO指责AI实验室制造网络安全危机并从中获利。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/)
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/)
 
 ---
 
-### US Senate passes new chip export controls
+### OpenAI is loosening restrictions on its models for cybersecurity pros
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-美国参议院通过新的芯片出口管制法案，旨在限制关键技术的国际流动。
+OpenAI放宽对网络安全专业人士模型的限制，以促进其在安全领域的应用和发展。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/)
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/)
 
 ---
 
-### Timothée Chalamet closes SNL with a plea for AI guardrails
+### Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-演员Timothée Chalamet在SNL结束时呼吁设立AI监管机制，以防止技术滥用。
+谷歌将删除关于AI搜索和流量下降的博客文章归咎于“编辑失误”。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/)
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/)
 
 ---
 
-### a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld
+### Anthropic releases new Sonnet and Opus models with enhanced 3D skills
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-a16z投资合伙人Martin Casado在AI领域取得显著成就，正打造个人版“西部世界”。
+Anthropic发布新模型Sonnet和Opus，增强3D能力，技术突破引关注。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/)
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/)
 
 ---
 
-### AICon 2026 北京站落幕：近 90 位嘉宾共探 AI Agent 规模化落地与工程边界
+### Another AI employee leaves Google over frontier pacing concerns
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
+
+又一AI员工因谷歌前沿进度担忧离职，关注AI领域人才流动。
+
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/)
+
+---
+
+### Anthropic 敦促开发者从智能体治理框架中移除过时的结构
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
 
-AICon 2026 北京站圆满结束，近90位嘉宾探讨AI Agent规模化落地与工程边界，共话AI发展新趋势。
+Anthropic呼吁开发者从智能体治理框架中移除过时结构，以促进AI领域可持续发展。
 
-**来源：** [InfoQ](https://www.infoq.cn/article/KXiE4f3RDyxdaekZcblZ)
-
----
-
-### Uber 通过模块化架构和隔离式集群重构广告市场
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
-
-Uber通过模块化架构和隔离式集群重构广告市场，实现高效广告投放和精准定位。
-
-**来源：** [InfoQ](https://www.infoq.cn/article/7QwoNFONhuBDGP4amrPW)
+**来源：** [InfoQ](https://www.infoq.cn/article/7KuQjT5O5XjlqWUC0cK8)
 
 ---
 
-### e2e：利用你自己的 Claude Code 或 Codex 登录，经由 ACP 运行代理测试步骤
+### 被大模型折腾了一年，Linux“二号人物”坦言：Al 翻出几十年的旧账，接下来18个月会很难熬
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
 
-e2e推出新功能，支持用户使用Claude Code或Codex登录，通过ACP运行代理测试步骤，提升测试效率。
+Linux“二号人物”表示，AI大模型一年来的影响导致Linux面临重大挑战，未来18个月将面临艰难时期。
 
-**来源：** [InfoQ](https://www.infoq.cn/article/l3IWvhwXkPbu5GHya80r)
+**来源：** [InfoQ](https://www.infoq.cn/article/Gc4ii4vamJ46Wq0ozmhI)
+
+---
+
+### LinkedIn 在 50 万台裸金属服务器上运行自托管 Kubernetes
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
+
+LinkedIn在50万台裸金属服务器上部署自托管Kubernetes，实现高效容器化运维。
+
+**来源：** [InfoQ](https://www.infoq.cn/article/H21wO3GraCPdQU783uOc)
 
 ---
 
