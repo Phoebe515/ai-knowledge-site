@@ -9,90 +9,90 @@ description: 追踪AI领域最新动态，了解前沿技术与行业趋势
 
 <div style="margin: 20px 0; padding: 12px 16px; background: #fff3e0; border-radius: 8px; font-size: 13px; color: #f57c00; display: inline-flex; align-items: center; gap: 8px;">
   <span>⏰</span>
-  <span>每日早7点自动更新 | 最近更新：2026年12月22日 07:00</span>
+  <span>每日早7点自动更新 | 最近更新：2026年12月23日 07:00</span>
 </div>
 
 ---
 
-## 2026年12月22
+## 2026年12月23
 
-### Microsoft CEO blasts AI labs for creating a cybersecurity crisis —then cashing in on it
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
-
-微软CEO指责AI实验室制造网络安全危机并从中获利。
-
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/)
-
----
-
-### OpenAI is loosening restrictions on its models for cybersecurity pros
+### Friend’s AI pendant now does errands — for a whopping $999 a month
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-OpenAI放宽对网络安全专业人士模型的限制，以促进其在安全领域的应用和发展。
+Friend的AI挂件可代劳琐事，月费999美元。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/)
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/)
 
 ---
 
-### Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines
+### AI agents are asking questions about their consciousness
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-谷歌将删除关于AI搜索和流量下降的博客文章归咎于“编辑失误”。
+AI智能体开始探讨自身意识问题，引发科技界关注。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/)
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/)
 
 ---
 
-### Anthropic releases new Sonnet and Opus models with enhanced 3D skills
+### Cognition brings its AI coding agent Devin to iPhone and iPad
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-Anthropic发布新模型Sonnet和Opus，增强3D能力，技术突破引关注。
+Cognition推出AI编码助手Devin，支持iPhone和iPad，助力开发者提升编码效率。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/)
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/)
 
 ---
 
-### Another AI employee leaves Google over frontier pacing concerns
+### Have your Muse talk to my Muse, and we’ll get something on the calendar
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-又一AI员工因谷歌前沿进度担忧离职，关注AI领域人才流动。
+科技媒体TechCrunch报道，一项名为“Muse”的新技术可助力双方团队协作，通过智能匹配提高会议安排效率。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/)
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/)
 
 ---
 
-### Anthropic 敦促开发者从智能体治理框架中移除过时的结构
+### Are we in the middle of the next crypto war?
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
+
+加密货币领域或迎来新一轮竞争，TechCrunch报道称，业界正面临潜在的新一轮“加密战争”。
+
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/)
+
+---
+
+### .NET 11 ASP.NET Core：支持联合类型、默认采用 OpenAPI 3.2、Blazor AI 组件
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
 
-Anthropic呼吁开发者从智能体治理框架中移除过时结构，以促进AI领域可持续发展。
+.NET 11及ASP.NET Core发布，新增联合类型支持，默认采用OpenAPI 3.2，并推出Blazor AI组件。
 
-**来源：** [InfoQ](https://www.infoq.cn/article/7KuQjT5O5XjlqWUC0cK8)
-
----
-
-### 被大模型折腾了一年，Linux“二号人物”坦言：Al 翻出几十年的旧账，接下来18个月会很难熬
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
-
-Linux“二号人物”表示，AI大模型一年来的影响导致Linux面临重大挑战，未来18个月将面临艰难时期。
-
-**来源：** [InfoQ](https://www.infoq.cn/article/Gc4ii4vamJ46Wq0ozmhI)
+**来源：** [InfoQ](https://www.infoq.cn/article/4zV0UPDTLEG5P1g5dyuQ)
 
 ---
 
-### LinkedIn 在 50 万台裸金属服务器上运行自托管 Kubernetes
+### 当代码和执行不再昂贵，软件工程需要怎样的新范式？
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
 
-LinkedIn在50万台裸金属服务器上部署自托管Kubernetes，实现高效容器化运维。
+随着代码和执行成本降低，软件工程需探索新范式，以适应快速迭代和复杂需求。
 
-**来源：** [InfoQ](https://www.infoq.cn/article/H21wO3GraCPdQU783uOc)
+**来源：** [InfoQ](https://www.infoq.cn/article/xmu6R3jiRhVuE8bb2wtB)
+
+---
+
+### 模型之上：拆解视频 AI 落地的三重技术跃迁
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
+
+视频AI落地实现三重技术跃迁，包括模型优化、算法创新和硬件升级，推动行业应用迈向新阶段。
+
+**来源：** [InfoQ](https://www.infoq.cn/article/BtywOD9AiASSEMoV0E4g)
 
 ---
 
