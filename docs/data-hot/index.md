@@ -9,7 +9,7 @@ description: 盘点全网最新数据方向AI应用热点，涵盖数据分析�
 
 <div style="margin: 20px 0; padding: 12px 16px; background: #e3f2fd; border-radius: 8px; font-size: 13px; color: #1976d2; display: inline-flex; align-items: center; gap: 8px;">
   <span>⏰</span>
-  <span>每日更新两次（早9点、下午14点）| 最近更新：2026年12月24日 09:00</span>
+  <span>每日更新两次（早9点、下午14点）| 最近更新：2026年12月24日 14:00</span>
 </div>
 
 ---
@@ -20,7 +20,7 @@ description: 盘点全网最新数据方向AI应用热点，涵盖数据分析�
 
 <span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 MIT Tech Review</span>
 
-MIT Tech Review评出年度最差科技，并探讨生物领域AI的争议。
+MIT Tech Review发布《The Download》，回顾年度最糟糕科技事件，同时探讨生物领域人工智能的挑战与机遇。
 
 **来源：** [MIT Tech Review](https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/)
 
@@ -30,7 +30,7 @@ MIT Tech Review评出年度最差科技，并探讨生物领域AI的争议。
 
 <span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 MIT Tech Review</span>
 
-生物学家担忧AI领域可能出现重大变革，担心其可能颠覆生物研究。
+生物学家担忧AI可能引发一场变革，MIT Tech Review指出，人工智能在数据分析和预测领域的快速发展，正对生物学研究产生深远影响。
 
 **来源：** [MIT Tech Review](https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/)
 
