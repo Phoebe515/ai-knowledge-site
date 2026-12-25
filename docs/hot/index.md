@@ -9,18 +9,48 @@ description: 追踪AI领域最新动态，了解前沿技术与行业趋势
 
 <div style="margin: 20px 0; padding: 12px 16px; background: #fff3e0; border-radius: 8px; font-size: 13px; color: #f57c00; display: inline-flex; align-items: center; gap: 8px;">
   <span>⏰</span>
-  <span>每日早7点自动更新 | 最近更新：2026年12月24日 07:00</span>
+  <span>每日早7点自动更新 | 最近更新：2026年12月25日 07:00</span>
 </div>
 
 ---
 
-## 2026年12月24
+## 2026年12月25
+
+### In defense of OpenAI’s anti-capitalist poet AI agents
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
+
+TechCrunch发表文章，为OpenAI开发的反资本主义诗人AI辩护，称其作品具有独特艺术价值，不应被资本化标签所束缚。
+
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/)
+
+---
+
+### Why tech made us feel insane this year
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
+
+今年，科技发展让许多人感到精神压力增大。TechCrunch分析了科技对人们心理的影响。
+
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/)
+
+---
+
+### Popular to-do app Things now works with ChatGPT and Claude
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
+
+知名待办事项应用Things新增ChatGPT和Claude支持，提升工作效率。
+
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/)
+
+---
 
 ### Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-Sam Altman提议设立新联邦机构，强调AI安全需政府关注。
+OpenAI CEO Sam Altman提议设立新的联邦机构，强调AI安全需联邦政府关注。
 
 **来源：** [TechCrunch](https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/)
 
@@ -30,69 +60,39 @@ Sam Altman提议设立新联邦机构，强调AI安全需政府关注。
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-Anthropic公司内部，AI代理主导运营，人类努力跟上。
+Anthropic内部，AI代理主导工作，人类努力跟上步伐。
 
 **来源：** [TechCrunch](https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/)
 
 ---
 
-### Palo Alto Networks to acquire Terra Security to tackle AI security threats
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
-
-Palo Alto Networks收购Terra Security，强化AI安全防护能力，应对日益增长的网络安全威胁。
-
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/)
-
----
-
-### Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
-
-Cloudflare报告12月网络安全响应电话增长3000%，AI黑客攻击兴起。
-
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/)
-
----
-
-### Friend’s AI pendant now does errands — for a whopping $999 a month
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
-
-友伴AI项链可代劳家务，月费999美元。
-
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/)
-
----
-
-### AI人才培养实效，听企业说｜一场培训撬动组织变革：某互联网企业的AI落地行动
+### 如何让几百个 Agent 同时跑得顺？英特尔与龙蜥在操作系统层找答案
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
 
-某互联网企业通过AI培训推动组织变革，实现AI落地，企业强调人才培养实效。
+英特尔与龙蜥合作，探索操作系统层面优化，确保数百Agent高效协同运行。
 
-**来源：** [InfoQ](https://www.infoq.cn/article/DfofolV2FLrIJRLGOqW8)
-
----
-
-### DNS 构建内存峰值从 79 GiB 降到 12 GiB，Cloudflare 发现瓶颈在每次重建的范围
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
-
-Cloudflare研究发现DNS构建内存峰值从79GiB降至12GiB，瓶颈在于每次重建的范围。
-
-**来源：** [InfoQ](https://www.infoq.cn/article/34C1LOR6xj1MOfB5b7Zo)
+**来源：** [InfoQ](https://www.infoq.cn/article/TQ8zJYBA3p4IQveQ3ZWE)
 
 ---
 
-### AI人才培养实效，听企业说｜从“不敢用”;到“用得动”：某跨境电商企业研发团队的AI破局之路
+### 别再让团队“小打小闹”用 AI 了——管理者的 AI 进阶实践指南
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
 
-某跨境电商企业研发团队通过AI人才培养，实现从“不敢用”到“用得动”的突破，推动AI技术落地应用。
+AI在团队中的应用不应局限于“小打小闹”，管理者需掌握进阶实践指南，提升团队AI应用水平。
 
-**来源：** [InfoQ](https://www.infoq.cn/article/YAUuIQdtXST0KjXFB0Y7)
+**来源：** [InfoQ](https://www.infoq.cn/article/eoMAXiYjdWvQ1Af5WlcN)
+
+---
+
+### 每天创建 50 万个代码仓库！AI Agent 正在逼 Git 基础设施重新设计
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
+
+AI Agent每日创建50万个代码仓库，推动Git基础设施重构。
+
+**来源：** [InfoQ](https://www.infoq.cn/article/8K0d7v7HNFVxhkH5y5yo)
 
 ---
 
