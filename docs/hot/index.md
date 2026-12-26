@@ -9,18 +9,28 @@ description: 追踪AI领域最新动态，了解前沿技术与行业趋势
 
 <div style="margin: 20px 0; padding: 12px 16px; background: #fff3e0; border-radius: 8px; font-size: 13px; color: #f57c00; display: inline-flex; align-items: center; gap: 8px;">
   <span>⏰</span>
-  <span>每日早7点自动更新 | 最近更新：2026年12月25日 07:00</span>
+  <span>每日早7点自动更新 | 最近更新：2026年12月26日 07:00</span>
 </div>
 
 ---
 
-## 2026年12月25
+## 2026年12月26
+
+### 2026 was the year AI pace-quitting became a thing
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
+
+2026年，AI领域“离职潮”现象兴起，大量AI人才跳槽，寻求更高发展平台。
+
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/)
+
+---
 
 ### In defense of OpenAI’s anti-capitalist poet AI agents
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-TechCrunch发表文章，为OpenAI开发的反资本主义诗人AI辩护，称其作品具有独特艺术价值，不应被资本化标签所束缚。
+TechCrunch发表文章，为OpenAI的反对资本主义诗人AI代理辩护，称其具有独特价值与意义。
 
 **来源：** [TechCrunch](https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/)
 
@@ -30,7 +40,7 @@ TechCrunch发表文章，为OpenAI开发的反资本主义诗人AI辩护，称�
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-今年，科技发展让许多人感到精神压力增大。TechCrunch分析了科技对人们心理的影响。
+今年，科技发展让我们感到疯狂，从AI到元宇宙，新技术层出不穷，挑战与机遇并存。
 
 **来源：** [TechCrunch](https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/)
 
@@ -40,7 +50,7 @@ TechCrunch发表文章，为OpenAI开发的反资本主义诗人AI辩护，称�
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-知名待办事项应用Things新增ChatGPT和Claude支持，提升工作效率。
+知名待办事项应用Things现已支持与ChatGPT和Claude协作，提升用户工作效率。
 
 **来源：** [TechCrunch](https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/)
 
@@ -50,49 +60,39 @@ TechCrunch发表文章，为OpenAI开发的反资本主义诗人AI辩护，称�
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-OpenAI CEO Sam Altman提议设立新的联邦机构，强调AI安全需联邦政府关注。
+Sam Altman提议成立新联邦机构，强调AI安全需政府关注。
 
 **来源：** [TechCrunch](https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/)
 
 ---
 
-### Inside Anthropic, AI agents run the show and humans try to catch up
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
-
-Anthropic内部，AI代理主导工作，人类努力跟上步伐。
-
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/)
-
----
-
-### 如何让几百个 Agent 同时跑得顺？英特尔与龙蜥在操作系统层找答案
+### 复杂业务 Agent 的持续进化：快手电商导购的 Harness Loop 实践
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
 
-英特尔与龙蜥合作，探索操作系统层面优化，确保数百Agent高效协同运行。
+快手电商导购的 Harness Loop 实践，推动复杂业务 Agent 持续进化，提升用户购物体验。
 
-**来源：** [InfoQ](https://www.infoq.cn/article/TQ8zJYBA3p4IQveQ3ZWE)
-
----
-
-### 别再让团队“小打小闹”用 AI 了——管理者的 AI 进阶实践指南
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
-
-AI在团队中的应用不应局限于“小打小闹”，管理者需掌握进阶实践指南，提升团队AI应用水平。
-
-**来源：** [InfoQ](https://www.infoq.cn/article/eoMAXiYjdWvQ1Af5WlcN)
+**来源：** [InfoQ](https://www.infoq.cn/article/3jbql9ZjS9V4GVDAfQUk)
 
 ---
 
-### 每天创建 50 万个代码仓库！AI Agent 正在逼 Git 基础设施重新设计
+### GitHub 推出用于跨设备 AI 代理会话的代理主机协议
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
 
-AI Agent每日创建50万个代码仓库，推动Git基础设施重构。
+GitHub发布代理主机协议，支持跨设备AI代理会话，提升多平台协作效率。
 
-**来源：** [InfoQ](https://www.infoq.cn/article/8K0d7v7HNFVxhkH5y5yo)
+**来源：** [InfoQ](https://www.infoq.cn/article/GeEhzOEaxCUVyulsa04K)
+
+---
+
+### 当 AI 开始按结果交付：收费逻辑、岗位与组织的连锁变化
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
+
+AI按结果交付模式兴起，引发收费逻辑、岗位及组织结构的变革。
+
+**来源：** [InfoQ](https://www.infoq.cn/article/BJiEjvfxoyjwTNU7Lu5q)
 
 ---
 
