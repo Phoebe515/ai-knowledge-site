@@ -9,18 +9,18 @@ description: 盘点全网最新数据方向AI应用热点，涵盖数据分析�
 
 <div style="margin: 20px 0; padding: 12px 16px; background: #e3f2fd; border-radius: 8px; font-size: 13px; color: #1976d2; display: inline-flex; align-items: center; gap: 8px;">
   <span>⏰</span>
-  <span>每日更新两次（早9点、下午14点）| 最近更新：2026年12月25日 14:00</span>
+  <span>每日更新两次（早9点、下午14点）| 最近更新：2026年12月26日 09:00</span>
 </div>
 
 ---
 
-## 2026年12月25
+## 2026年12月26
 
 ### The Download: The year’s worst tech and biology’s AI reckoning
 
 <span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 MIT Tech Review</span>
 
-MIT Tech Review回顾年度最差科技，同时聚焦生物AI领域的重要辩论和数据挑战。
+MIT Tech Review回顾年度最差科技产品，并探讨生物领域AI的挑战与机遇。
 
 **来源：** [MIT Tech Review](https://www.technologyreview.com/2026/12/22/1154532/the-download-worst-tech-2026-biology-ai-reckoning/)
 
