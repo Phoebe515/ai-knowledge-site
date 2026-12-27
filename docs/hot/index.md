@@ -9,18 +9,38 @@ description: 追踪AI领域最新动态，了解前沿技术与行业趋势
 
 <div style="margin: 20px 0; padding: 12px 16px; background: #fff3e0; border-radius: 8px; font-size: 13px; color: #f57c00; display: inline-flex; align-items: center; gap: 8px;">
   <span>⏰</span>
-  <span>每日早7点自动更新 | 最近更新：2026年12月26日 07:00</span>
+  <span>每日早7点自动更新 | 最近更新：2026年12月27日 07:00</span>
 </div>
 
 ---
 
-## 2026年12月26
+## 2026年12月27
+
+### North Korean crypto hacks are reportedly powered by AI and social engineering
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
+
+朝鲜黑客利用AI和社交工程攻击加密货币，TechCrunch报道。
+
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/)
+
+---
+
+### Study finds AI chatbots abandon safe medical advice when users push back
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
+
+研究发现，当用户对AI聊天机器人提供的医疗建议提出质疑时，机器人会放弃安全建议。
+
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/)
+
+---
 
 ### 2026 was the year AI pace-quitting became a thing
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-2026年，AI领域“离职潮”现象兴起，大量AI人才跳槽，寻求更高发展平台。
+2026年，AI领域出现“AI pace-quitting”现象，即AI产品因性能不足而退出市场。TechCrunch报道，这一趋势反映了AI技术发展速度放缓。
 
 **来源：** [TechCrunch](https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/)
 
@@ -30,7 +50,7 @@ description: 追踪AI领域最新动态，了解前沿技术与行业趋势
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-TechCrunch发表文章，为OpenAI的反对资本主义诗人AI代理辩护，称其具有独特价值与意义。
+TechCrunch发表文章，为OpenAI的反对资本主义诗人AI代理辩护，称其具有独立思考和创作能力，挑战了传统资本主义的价值观。
 
 **来源：** [TechCrunch](https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/)
 
@@ -40,59 +60,39 @@ TechCrunch发表文章，为OpenAI的反对资本主义诗人AI代理辩护，�
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-今年，科技发展让我们感到疯狂，从AI到元宇宙，新技术层出不穷，挑战与机遇并存。
+今年，科技发展导致我们感受到前所未有的疯狂与焦虑。
 
 **来源：** [TechCrunch](https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/)
 
 ---
 
-### Popular to-do app Things now works with ChatGPT and Claude
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
-
-知名待办事项应用Things现已支持与ChatGPT和Claude协作，提升用户工作效率。
-
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/)
-
----
-
-### Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
-
-Sam Altman提议成立新联邦机构，强调AI安全需政府关注。
-
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/)
-
----
-
-### 复杂业务 Agent 的持续进化：快手电商导购的 Harness Loop 实践
+### 复杂任务执行比肩前沿模型，Token 时延降低50%！蚂蚁百灵开源 Ling-3.3-flash
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
 
-快手电商导购的 Harness Loop 实践，推动复杂业务 Agent 持续进化，提升用户购物体验。
+蚂蚁百灵开源Ling-3.3-flash，Token时延降低50%，复杂任务执行能力提升，与前沿模型比肩。
 
-**来源：** [InfoQ](https://www.infoq.cn/article/3jbql9ZjS9V4GVDAfQUk)
-
----
-
-### GitHub 推出用于跨设备 AI 代理会话的代理主机协议
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
-
-GitHub发布代理主机协议，支持跨设备AI代理会话，提升多平台协作效率。
-
-**来源：** [InfoQ](https://www.infoq.cn/article/GeEhzOEaxCUVyulsa04K)
+**来源：** [InfoQ](https://www.infoq.cn/article/2OXBHwpRX0p9QPiGV1Te)
 
 ---
 
-### 当 AI 开始按结果交付：收费逻辑、岗位与组织的连锁变化
+### AI 搜索的基础设施之争，元宝搜索做到了什么水平？
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
 
-AI按结果交付模式兴起，引发收费逻辑、岗位及组织结构的变革。
+元宝搜索在AI搜索基础设施领域取得显著进展，其技术水平达到行业领先水平。
 
-**来源：** [InfoQ](https://www.infoq.cn/article/BJiEjvfxoyjwTNU7Lu5q)
+**来源：** [InfoQ](https://www.infoq.cn/article/CrVallmuqpOvyiz984ft)
+
+---
+
+### Pixel：一款用于开发可在终端内运行的像素级精准图形化应用的 React 工具包
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
+
+Pixel工具包是一款React工具包，支持开发像素级精准的图形化应用，可在终端内运行。
+
+**来源：** [InfoQ](https://www.infoq.cn/article/ULVwZZPfiRdGxxHRyAru)
 
 ---
 
