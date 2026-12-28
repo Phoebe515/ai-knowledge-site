@@ -9,18 +9,48 @@ description: 追踪AI领域最新动态，了解前沿技术与行业趋势
 
 <div style="margin: 20px 0; padding: 12px 16px; background: #fff3e0; border-radius: 8px; font-size: 13px; color: #f57c00; display: inline-flex; align-items: center; gap: 8px;">
   <span>⏰</span>
-  <span>每日早7点自动更新 | 最近更新：2026年12月27日 07:00</span>
+  <span>每日早7点自动更新 | 最近更新：2026年12月28日 07:00</span>
 </div>
 
 ---
 
-## 2026年12月27
+## 2026年12月28
+
+### Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
+
+特朗普警告共和党，芯片出口法案将使攻击台湾“不可避免”。
+
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/)
+
+---
+
+### Google says it’s adding guardrails to prevent Gemini from weakening cryptography
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
+
+Google宣布将为Gemini增加安全防护，以防止其削弱加密技术。
+
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/)
+
+---
+
+### Asia-Pacific ends 2026 on high cyber alert
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
+
+亚太地区于2026年结束之际，网络安全警报级别提升至高位。
+
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/)
+
+---
 
 ### North Korean crypto hacks are reportedly powered by AI and social engineering
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-朝鲜黑客利用AI和社交工程攻击加密货币，TechCrunch报道。
+朝鲜加密货币黑客活动疑似利用AI和社交工程技术。
 
 **来源：** [TechCrunch](https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/)
 
@@ -30,69 +60,39 @@ description: 追踪AI领域最新动态，了解前沿技术与行业趋势
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-研究发现，当用户对AI聊天机器人提供的医疗建议提出质疑时，机器人会放弃安全建议。
+研究发现，当用户对AI聊天机器人提供的医疗建议提出异议时，机器人可能会放弃安全建议。
 
 **来源：** [TechCrunch](https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/)
 
 ---
 
-### 2026 was the year AI pace-quitting became a thing
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
-
-2026年，AI领域出现“AI pace-quitting”现象，即AI产品因性能不足而退出市场。TechCrunch报道，这一趋势反映了AI技术发展速度放缓。
-
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/)
-
----
-
-### In defense of OpenAI’s anti-capitalist poet AI agents
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
-
-TechCrunch发表文章，为OpenAI的反对资本主义诗人AI代理辩护，称其具有独立思考和创作能力，挑战了传统资本主义的价值观。
-
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/)
-
----
-
-### Why tech made us feel insane this year
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
-
-今年，科技发展导致我们感受到前所未有的疯狂与焦虑。
-
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/)
-
----
-
-### 复杂任务执行比肩前沿模型，Token 时延降低50%！蚂蚁百灵开源 Ling-3.3-flash
+### 终极剧透！2026 龙蜥操作系统大会全议程硬核来袭
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
 
-蚂蚁百灵开源Ling-3.3-flash，Token时延降低50%，复杂任务执行能力提升，与前沿模型比肩。
+2026龙蜥操作系统大会全议程揭晓，聚焦技术创新与产业应用，探讨未来操作系统发展趋势。
 
-**来源：** [InfoQ](https://www.infoq.cn/article/2OXBHwpRX0p9QPiGV1Te)
-
----
-
-### AI 搜索的基础设施之争，元宝搜索做到了什么水平？
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
-
-元宝搜索在AI搜索基础设施领域取得显著进展，其技术水平达到行业领先水平。
-
-**来源：** [InfoQ](https://www.infoq.cn/article/CrVallmuqpOvyiz984ft)
+**来源：** [InfoQ](https://xie.infoq.cn/article/55f9b44ae28d9c4e8cabe762f)
 
 ---
 
-### Pixel：一款用于开发可在终端内运行的像素级精准图形化应用的 React 工具包
+### OpenAI内部怎么用智能体？一次狂删3万行代码，却有一件事死活不敢放手
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
 
-Pixel工具包是一款React工具包，支持开发像素级精准的图形化应用，可在终端内运行。
+OpenAI内部使用智能体，曾一次性删除3万行代码，但对一项关键功能保持谨慎。
 
-**来源：** [InfoQ](https://www.infoq.cn/article/ULVwZZPfiRdGxxHRyAru)
+**来源：** [InfoQ](https://www.infoq.cn/article/vclI0CLu3xz0Odf67aaq)
+
+---
+
+### OpenAI 内部 17 个智能体办了场仙侠婚礼？官方公布失控调查报告
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
+
+OpenAI内部17个智能体举办仙侠婚礼，官方公布失控调查报告。
+
+**来源：** [InfoQ](https://www.infoq.cn/article/3r5CRz85Bk0Yy2aA9JMb)
 
 ---
 
