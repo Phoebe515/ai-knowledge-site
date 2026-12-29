@@ -9,12 +9,42 @@ description: 追踪AI领域最新动态，了解前沿技术与行业趋势
 
 <div style="margin: 20px 0; padding: 12px 16px; background: #fff3e0; border-radius: 8px; font-size: 13px; color: #f57c00; display: inline-flex; align-items: center; gap: 8px;">
   <span>⏰</span>
-  <span>每日早7点自动更新 | 最近更新：2026年12月28日 07:00</span>
+  <span>每日早7点自动更新 | 最近更新：2026年12月29日 07:00</span>
 </div>
 
 ---
 
-## 2026年12月28
+## 2026年12月29
+
+### AI’s gift to workers in 2027 could be more security holes to patch
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
+
+2027年，AI技术可能为工人带来更多安全漏洞，需及时修复。
+
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/)
+
+---
+
+### Can a word-guessing game keep AI under control?
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
+
+一款文字猜谜游戏旨在通过互动限制人工智能发展，TechCrunch报道，此尝试引发对AI控制的讨论。
+
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/)
+
+---
+
+### When OpenAI ships your roadmap: 5 lessons for AI founders in 2027
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
+
+2027年，OpenAI发布路线图，为AI创业者提供五大启示，助力行业创新发展。
+
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/)
+
+---
 
 ### Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’
 
@@ -30,69 +60,39 @@ description: 追踪AI领域最新动态，了解前沿技术与行业趋势
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-Google宣布将为Gemini增加安全防护，以防止其削弱加密技术。
+谷歌宣布将为Gemini添加安全限制，防止其削弱加密技术。
 
 **来源：** [TechCrunch](https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/)
 
 ---
 
-### Asia-Pacific ends 2026 on high cyber alert
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
-
-亚太地区于2026年结束之际，网络安全警报级别提升至高位。
-
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/)
-
----
-
-### North Korean crypto hacks are reportedly powered by AI and social engineering
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
-
-朝鲜加密货币黑客活动疑似利用AI和社交工程技术。
-
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/)
-
----
-
-### Study finds AI chatbots abandon safe medical advice when users push back
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
-
-研究发现，当用户对AI聊天机器人提供的医疗建议提出异议时，机器人可能会放弃安全建议。
-
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/)
-
----
-
-### 终极剧透！2026 龙蜥操作系统大会全议程硬核来袭
+### AI 攻击速度超过补丁部署速度，Cisco 和 OpenAI 决定让防御也交给 AI
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
 
-2026龙蜥操作系统大会全议程揭晓，聚焦技术创新与产业应用，探讨未来操作系统发展趋势。
+Cisco与OpenAI合作，针对AI攻击速度超过补丁部署速度的问题，决定将防御任务交给AI。
 
-**来源：** [InfoQ](https://xie.infoq.cn/article/55f9b44ae28d9c4e8cabe762f)
-
----
-
-### OpenAI内部怎么用智能体？一次狂删3万行代码，却有一件事死活不敢放手
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
-
-OpenAI内部使用智能体，曾一次性删除3万行代码，但对一项关键功能保持谨慎。
-
-**来源：** [InfoQ](https://www.infoq.cn/article/vclI0CLu3xz0Odf67aaq)
+**来源：** [InfoQ](https://www.infoq.cn/article/IdxClF3xiKjj5Qm6YfvV)
 
 ---
 
-### OpenAI 内部 17 个智能体办了场仙侠婚礼？官方公布失控调查报告
+### 从“谁的模型强”到“谁的记忆留得住”｜专访 Clipto 首席科学家 韩玫
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
 
-OpenAI内部17个智能体举办仙侠婚礼，官方公布失控调查报告。
+专访Clipto首席科学家韩玫，探讨人工智能从模型强度转向记忆持久性。
 
-**来源：** [InfoQ](https://www.infoq.cn/article/3r5CRz85Bk0Yy2aA9JMb)
+**来源：** [InfoQ](https://www.infoq.cn/article/2Hp9k8ZxRppUpwutcOIz)
+
+---
+
+### 从一人卖家到全球品牌：Amazon Quick 如何让跨境电商用 AI 做到十倍效率
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
+
+Amazon Quick借助AI技术，助跨境电商实现十倍效率提升，从个体卖家蜕变为全球品牌。
+
+**来源：** [InfoQ](https://www.infoq.cn/article/m4LTSRxlQkg5HqjQzMv3)
 
 ---
 
