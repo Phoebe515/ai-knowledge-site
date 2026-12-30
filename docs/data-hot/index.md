@@ -9,18 +9,28 @@ description: 盘点全网最新数据方向AI应用热点，涵盖数据分析�
 
 <div style="margin: 20px 0; padding: 12px 16px; background: #e3f2fd; border-radius: 8px; font-size: 13px; color: #1976d2; display: inline-flex; align-items: center; gap: 8px;">
   <span>⏰</span>
-  <span>每日更新两次（早9点、下午14点）| 最近更新：2026年12月29日 14:00</span>
+  <span>每日更新两次（早9点、下午14点）| 最近更新：2026年12月30日 09:00</span>
 </div>
 
 ---
 
-## 2026年12月29
+## 2026年12月30
+
+### Nvidia’s biggest startup bets since 2023, from AI labs to robots
+
+<span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
+
+Nvidia加大在AI实验室和机器人领域的投资力度，自2023年以来推出多项初创企业项目。
+
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/)
+
+---
 
 ### Energy storage had a big 2026. Its future looks even brighter.
 
 <span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-2026年，储能行业迎来爆发，AI技术助力效率提升，未来发展前景广阔。
+2026年储能市场爆发，AI技术助力效率提升，未来发展前景广阔。
 
 **来源：** [TechCrunch](https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/)
 
@@ -30,49 +40,9 @@ description: 盘点全网最新数据方向AI应用热点，涵盖数据分析�
 
 <span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-特朗普警告共和党，芯片出口法案将使攻击台湾“不可避免”，涉及数据AI领域供应链安全。
+特朗普警告共和党，芯片出口法案将使对台湾攻击“不可避免”，对数据AI产业或受影响。
 
 **来源：** [TechCrunch](https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/)
-
----
-
-### Elizabeth Holmes has a new legal team
-
-<span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
-
-Elizabeth Holmes更换新法律团队，或影响其与数据AI相关的法律纠纷。
-
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/)
-
----
-
-### The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield
-
-<span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
-
-TechCrunch报道，38家生物科技、制药、健康与养生初创企业脱颖而出，其中多家公司运用数据AI技术推动行业发展。
-
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/)
-
----
-
-### North Korean crypto hacks are reportedly powered by AI and social engineering
-
-<span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
-
-据TechCrunch报道，朝鲜加密货币黑客活动涉嫌利用AI和社会工程学。
-
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/)
-
----
-
-### LinkedIn 使用 Database Pin 在不停机数据库迁移过程中保障数据一致性
-
-<span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
-
-LinkedIn采用Database Pin技术，在不停机数据库迁移中保障数据一致性，有效利用数据AI技术提升数据库稳定性。
-
-**来源：** [InfoQ](https://www.infoq.cn/article/hDiyoRtfFASif3GtKfZT)
 
 ---
 
@@ -80,7 +50,7 @@ LinkedIn采用Database Pin技术，在不停机数据库迁移中保障数据一
 
 <span class="difficulty-beginner">数据AI热点</span> <span style="color: #999; font-size: 13px;">📖 MIT Tech Review</span>
 
-MIT研究团队发现新型不可见光技术，可提升室内空气质量，数据AI技术助力室内环境监测与优化。
+麻省理工学院研发新型无影光源，通过AI技术改善室内空气质量，保障居住安全。
 
 **来源：** [MIT Tech Review](https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/)
 
