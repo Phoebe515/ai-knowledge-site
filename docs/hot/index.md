@@ -9,90 +9,90 @@ description: 追踪AI领域最新动态，了解前沿技术与行业趋势
 
 <div style="margin: 20px 0; padding: 12px 16px; background: #fff3e0; border-radius: 8px; font-size: 13px; color: #f57c00; display: inline-flex; align-items: center; gap: 8px;">
   <span>⏰</span>
-  <span>每日早7点自动更新 | 最近更新：2026年12月29日 07:00</span>
+  <span>每日早7点自动更新 | 最近更新：2026年12月30日 07:00</span>
 </div>
 
 ---
 
-## 2026年12月29
+## 2026年12月30
 
-### AI’s gift to workers in 2027 could be more security holes to patch
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
-
-2027年，AI技术可能为工人带来更多安全漏洞，需及时修复。
-
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/)
-
----
-
-### Can a word-guessing game keep AI under control?
+### Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-一款文字猜谜游戏旨在通过互动限制人工智能发展，TechCrunch报道，此尝试引发对AI控制的讨论。
+Meta在公开场合宣称AI前景光明，但首席AI官私下描绘了一幅截然不同的图景。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/)
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/)
 
 ---
 
-### When OpenAI ships your roadmap: 5 lessons for AI founders in 2027
+### We dug, we pestered, we published: our favorite scoops of 2026
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-2027年，OpenAI发布路线图，为AI创业者提供五大启示，助力行业创新发展。
+2026年，TechCrunch团队挖掘、追问、发布多起重磅科技新闻，呈现年度最佳独家报道。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/)
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/)
 
 ---
 
-### Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’
+### XPeng CEO says humanoid robots could become more profitable than its cars
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-特朗普警告共和党，芯片出口法案将使攻击台湾“不可避免”。
+小鹏汽车CEO表示，人形机器人业务有望比汽车业务更具盈利潜力。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/)
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/)
 
 ---
 
-### Google says it’s adding guardrails to prevent Gemini from weakening cryptography
+### Nvidia’s biggest startup bets since 2023, from AI labs to robots
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-谷歌宣布将为Gemini添加安全限制，防止其削弱加密技术。
+Nvidia自2023年以来加大在AI实验室和机器人领域的投资，押注新兴科技发展。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/)
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/)
 
 ---
 
-### AI 攻击速度超过补丁部署速度，Cisco 和 OpenAI 决定让防御也交给 AI
+### AI will get cheaper to use, and pricier to build, in 2027
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
+
+2027年，AI使用成本将降低，构建成本将上升。
+
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/)
+
+---
+
+### Devframe：一个适用于可插拔开发工具的、框架无关的基础架构
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
 
-Cisco与OpenAI合作，针对AI攻击速度超过补丁部署速度的问题，决定将防御任务交给AI。
+Devframe推出框架无关基础架构，支持可插拔开发工具，助力开发者高效构建应用。
 
-**来源：** [InfoQ](https://www.infoq.cn/article/IdxClF3xiKjj5Qm6YfvV)
-
----
-
-### 从“谁的模型强”到“谁的记忆留得住”｜专访 Clipto 首席科学家 韩玫
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
-
-专访Clipto首席科学家韩玫，探讨人工智能从模型强度转向记忆持久性。
-
-**来源：** [InfoQ](https://www.infoq.cn/article/2Hp9k8ZxRppUpwutcOIz)
+**来源：** [InfoQ](https://www.infoq.cn/article/eUWaqIfApBLcBNB44exF)
 
 ---
 
-### 从一人卖家到全球品牌：Amazon Quick 如何让跨境电商用 AI 做到十倍效率
+### 让好内容发生，让真经验流动｜AICon 北京 2026 优秀出品人与明星讲师揭晓
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
 
-Amazon Quick借助AI技术，助跨境电商实现十倍效率提升，从个体卖家蜕变为全球品牌。
+AICon北京2026揭晓优秀出品人与明星讲师，聚焦优质内容与真实经验分享。
 
-**来源：** [InfoQ](https://www.infoq.cn/article/m4LTSRxlQkg5HqjQzMv3)
+**来源：** [InfoQ](https://www.infoq.cn/article/XjxtEp1VcL8ZPosMduTD)
+
+---
+
+### 从问数到自建 Agent，出海企业正在把主动权还给业务一线
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
+
+出海企业通过自建Agent，从问数转向主动服务，将主动权归还业务一线，提升响应速度和服务质量。
+
+**来源：** [InfoQ](https://www.infoq.cn/article/JxP3MAsGwU3ZaOvSpvGg)
 
 ---
 
