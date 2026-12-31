@@ -9,18 +9,38 @@ description: 追踪AI领域最新动态，了解前沿技术与行业趋势
 
 <div style="margin: 20px 0; padding: 12px 16px; background: #fff3e0; border-radius: 8px; font-size: 13px; color: #f57c00; display: inline-flex; align-items: center; gap: 8px;">
   <span>⏰</span>
-  <span>每日早7点自动更新 | 最近更新：2026年12月30日 07:00</span>
+  <span>每日早7点自动更新 | 最近更新：2026年12月31日 07:00</span>
 </div>
 
 ---
 
-## 2026年12月30
+## 2026年12月31
+
+### The worst hacks, breaches, and cyberattacks of 2026
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
+
+2026年，TechCrunch盘点史上最严重的黑客攻击、数据泄露和网络安全事件，揭示网络安全的严峻挑战。
+
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/)
+
+---
+
+### How to get the AI pop-ups in your Google Docs to go away
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
+
+谷歌文档AI弹窗无法关闭？TechCrunch教你轻松解决。
+
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/)
+
+---
 
 ### Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-Meta在公开场合宣称AI前景光明，但首席AI官私下描绘了一幅截然不同的图景。
+Meta对外宣扬AI前景光明，但其首席AI官私下描绘了截然不同的图景。
 
 **来源：** [TechCrunch](https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/)
 
@@ -30,7 +50,7 @@ Meta在公开场合宣称AI前景光明，但首席AI官私下描绘了一幅截
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-2026年，TechCrunch团队挖掘、追问、发布多起重磅科技新闻，呈现年度最佳独家报道。
+2026年，TechCrunch团队历经挖掘、追踪，推出年度最佳独家报道，展现科技行业精彩瞬间。
 
 **来源：** [TechCrunch](https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/)
 
@@ -40,59 +60,39 @@ Meta在公开场合宣称AI前景光明，但首席AI官私下描绘了一幅截
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-小鹏汽车CEO表示，人形机器人业务有望比汽车业务更具盈利潜力。
+小鹏汽车CEO表示，人形机器人可能比汽车更具盈利潜力。
 
 **来源：** [TechCrunch](https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/)
 
 ---
 
-### Nvidia’s biggest startup bets since 2023, from AI labs to robots
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
-
-Nvidia自2023年以来加大在AI实验室和机器人领域的投资，押注新兴科技发展。
-
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/)
-
----
-
-### AI will get cheaper to use, and pricier to build, in 2027
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
-
-2027年，AI使用成本将降低，构建成本将上升。
-
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/)
-
----
-
-### Devframe：一个适用于可插拔开发工具的、框架无关的基础架构
+### Storybook 11 正式发布：新增智能体能力、CSF 4 Factory API 与无界面 CLI
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
 
-Devframe推出框架无关基础架构，支持可插拔开发工具，助力开发者高效构建应用。
+Storybook 11正式发布，新增智能体能力、CSF 4 Factory API和无界面CLI，提升开发效率。
 
-**来源：** [InfoQ](https://www.infoq.cn/article/eUWaqIfApBLcBNB44exF)
-
----
-
-### 让好内容发生，让真经验流动｜AICon 北京 2026 优秀出品人与明星讲师揭晓
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
-
-AICon北京2026揭晓优秀出品人与明星讲师，聚焦优质内容与真实经验分享。
-
-**来源：** [InfoQ](https://www.infoq.cn/article/XjxtEp1VcL8ZPosMduTD)
+**来源：** [InfoQ](https://www.infoq.cn/article/Sa38hhtJwuwAYudziL4m)
 
 ---
 
-### 从问数到自建 Agent，出海企业正在把主动权还给业务一线
+### 谷歌两款 Gemini 4 模型代码被盗，FBI 介入调查！
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
 
-出海企业通过自建Agent，从问数转向主动服务，将主动权归还业务一线，提升响应速度和服务质量。
+谷歌两款Gemini 4模型代码被盗，FBI介入调查。涉嫌犯罪行为，安全漏洞引发关注。
 
-**来源：** [InfoQ](https://www.infoq.cn/article/JxP3MAsGwU3ZaOvSpvGg)
+**来源：** [InfoQ](https://www.infoq.cn/article/EKrP3lY7L47yR1dtyWE4)
+
+---
+
+### Kiro Crew 保障软件工厂每周千条 PR 稳定交付
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
+
+Kiro Crew保障软件工厂每周千条PR稳定交付，提升软件开发效率。
+
+**来源：** [InfoQ](https://www.infoq.cn/article/jykKeNfwExF3imqZfjEM)
 
 ---
 
