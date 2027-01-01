@@ -9,18 +9,38 @@ description: 追踪AI领域最新动态，了解前沿技术与行业趋势
 
 <div style="margin: 20px 0; padding: 12px 16px; background: #fff3e0; border-radius: 8px; font-size: 13px; color: #f57c00; display: inline-flex; align-items: center; gap: 8px;">
   <span>⏰</span>
-  <span>每日早7点自动更新 | 最近更新：2026年12月31日 07:00</span>
+  <span>每日早7点自动更新 | 最近更新：2027年01月01日 07:00</span>
 </div>
 
 ---
 
-## 2026年12月31
+## 2027年01月01
+
+### AI is coming up with math that even experts find strange
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
+
+AI在数学领域的创新引发专家困惑，其生成的数学问题复杂且难以解释。
+
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/)
+
+---
+
+### The AI graveyard: a running list of projects and startups that didn’t make it
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
+
+TechCrunch发布AI领域“墓地”列表，记录未成功的项目和初创企业。
+
+**来源：** [TechCrunch](https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/)
+
+---
 
 ### The worst hacks, breaches, and cyberattacks of 2026
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-2026年，TechCrunch盘点史上最严重的黑客攻击、数据泄露和网络安全事件，揭示网络安全的严峻挑战。
+2026年，TechCrunch盘点史上最严重的网络攻击事件，揭示黑客、安全漏洞对信息安全构成重大威胁。
 
 **来源：** [TechCrunch](https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/)
 
@@ -30,7 +50,7 @@ description: 追踪AI领域最新动态，了解前沿技术与行业趋势
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-谷歌文档AI弹窗无法关闭？TechCrunch教你轻松解决。
+Google Docs AI弹窗困扰？TechCrunch教你轻松关闭。调整设置，告别干扰，专注写作。
 
 **来源：** [TechCrunch](https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/)
 
@@ -40,59 +60,39 @@ description: 追踪AI领域最新动态，了解前沿技术与行业趋势
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-Meta对外宣扬AI前景光明，但其首席AI官私下描绘了截然不同的图景。
+Meta在公开场合宣扬AI美好前景，但其首席AI官私下描绘了一幅截然不同的画面。
 
 **来源：** [TechCrunch](https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/)
 
 ---
 
-### We dug, we pestered, we published: our favorite scoops of 2026
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
-
-2026年，TechCrunch团队历经挖掘、追踪，推出年度最佳独家报道，展现科技行业精彩瞬间。
-
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/)
-
----
-
-### XPeng CEO says humanoid robots could become more profitable than its cars
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
-
-小鹏汽车CEO表示，人形机器人可能比汽车更具盈利潜力。
-
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/)
-
----
-
-### Storybook 11 正式发布：新增智能体能力、CSF 4 Factory API 与无界面 CLI
+### Strands Evals 的治理框架优化在提高智能体成功率的同时减少了 token 使用量
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
 
-Storybook 11正式发布，新增智能体能力、CSF 4 Factory API和无界面CLI，提升开发效率。
+Strands Evals治理框架优化提升智能体成功率，同时降低token使用量。
 
-**来源：** [InfoQ](https://www.infoq.cn/article/Sa38hhtJwuwAYudziL4m)
-
----
-
-### 谷歌两款 Gemini 4 模型代码被盗，FBI 介入调查！
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
-
-谷歌两款Gemini 4模型代码被盗，FBI介入调查。涉嫌犯罪行为，安全漏洞引发关注。
-
-**来源：** [InfoQ](https://www.infoq.cn/article/EKrP3lY7L47yR1dtyWE4)
+**来源：** [InfoQ](https://www.infoq.cn/article/XUJczZGryHpMICzoBc2d)
 
 ---
 
-### Kiro Crew 保障软件工厂每周千条 PR 稳定交付
+### Canvas 获得 HTML 的交互能力，Web 开发者却要面对新的隐私争议
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
 
-Kiro Crew保障软件工厂每周千条PR稳定交付，提升软件开发效率。
+Canvas获HTML交互能力，引发隐私争议，Web开发者面临挑战。
 
-**来源：** [InfoQ](https://www.infoq.cn/article/jykKeNfwExF3imqZfjEM)
+**来源：** [InfoQ](https://www.infoq.cn/article/rNK4ApVQHQLyYTqiZ7Pq)
+
+---
+
+### Claude Code 创始人想用 AI 解决祖传代码维护难题，但现实给了一记重锤
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
+
+Claude Code 创始人尝试用 AI 解决代码维护难题，但面临重重挑战。
+
+**来源：** [InfoQ](https://www.infoq.cn/article/1CCtH8w6FjaAp2PvQeQH)
 
 ---
 
