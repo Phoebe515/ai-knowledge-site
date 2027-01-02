@@ -9,18 +9,28 @@ description: 追踪AI领域最新动态，了解前沿技术与行业趋势
 
 <div style="margin: 20px 0; padding: 12px 16px; background: #fff3e0; border-radius: 8px; font-size: 13px; color: #f57c00; display: inline-flex; align-items: center; gap: 8px;">
   <span>⏰</span>
-  <span>每日早7点自动更新 | 最近更新：2027年01月01日 07:00</span>
+  <span>每日早7点自动更新 | 最近更新：2027年01月02日 07:00</span>
 </div>
 
 ---
 
-## 2027年01月01
+## 2027年01月02
+
+### How to regain control of your feed if you’re sticking with social media
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
+
+在TechCrunch的文章中，教你如何在继续使用社交媒体的同时，重新掌控你的信息流。
+
+**来源：** [TechCrunch](https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/)
+
+---
 
 ### AI is coming up with math that even experts find strange
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-AI在数学领域的创新引发专家困惑，其生成的数学问题复杂且难以解释。
+AI在数学领域提出专家也觉得奇怪的公式，引发科技界关注。
 
 **来源：** [TechCrunch](https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/)
 
@@ -30,7 +40,7 @@ AI在数学领域的创新引发专家困惑，其生成的数学问题复杂且
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-TechCrunch发布AI领域“墓地”列表，记录未成功的项目和初创企业。
+TechCrunch发布AI领域失败项目与初创企业列表，揭示行业淘汰现状。
 
 **来源：** [TechCrunch](https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/)
 
@@ -40,7 +50,7 @@ TechCrunch发布AI领域“墓地”列表，记录未成功的项目和初创�
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-2026年，TechCrunch盘点史上最严重的网络攻击事件，揭示黑客、安全漏洞对信息安全构成重大威胁。
+2026年，TechCrunch盘点史上最严重的黑客攻击、数据泄露和网络安全事件，揭示网络安全的严峻挑战。
 
 **来源：** [TechCrunch](https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/)
 
@@ -50,19 +60,29 @@ TechCrunch发布AI领域“墓地”列表，记录未成功的项目和初创�
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
 
-Google Docs AI弹窗困扰？TechCrunch教你轻松关闭。调整设置，告别干扰，专注写作。
+Google Docs中AI弹窗困扰可解，关闭方法如下：进入“文件”菜单，选择“文档设置”，在“高级”选项中找到“AI功能”并关闭。
 
 **来源：** [TechCrunch](https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/)
 
 ---
 
-### Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture
+### Exact：面向 AI 原生的语言与框架，用于构建原生跨平台应用
 
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 TechCrunch</span>
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
 
-Meta在公开场合宣扬AI美好前景，但其首席AI官私下描绘了一幅截然不同的画面。
+Exact推出面向AI原生的语言与框架，助力构建原生跨平台应用，提升开发效率与用户体验。
 
-**来源：** [TechCrunch](https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/)
+**来源：** [InfoQ](https://www.infoq.cn/article/gmJL3rYjeTjzGHulm9qf)
+
+---
+
+### 深入解析 Honeycomb 从 Lambda 函数向托管实例的转型
+
+<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
+
+Honeycomb宣布从Lambda函数转型至托管实例，提升性能和扩展性。新架构支持更灵活的部署和更高效的资源利用。
+
+**来源：** [InfoQ](https://www.infoq.cn/article/kEKqctkW7Yy80g924VkL)
 
 ---
 
@@ -70,29 +90,9 @@ Meta在公开场合宣扬AI美好前景，但其首席AI官私下描绘了一幅
 
 <span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
 
-Strands Evals治理框架优化提升智能体成功率，同时降低token使用量。
+Strands Evals优化治理框架，提升智能体成功率，降低token使用量。
 
 **来源：** [InfoQ](https://www.infoq.cn/article/XUJczZGryHpMICzoBc2d)
-
----
-
-### Canvas 获得 HTML 的交互能力，Web 开发者却要面对新的隐私争议
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
-
-Canvas获HTML交互能力，引发隐私争议，Web开发者面临挑战。
-
-**来源：** [InfoQ](https://www.infoq.cn/article/rNK4ApVQHQLyYTqiZ7Pq)
-
----
-
-### Claude Code 创始人想用 AI 解决祖传代码维护难题，但现实给了一记重锤
-
-<span class="difficulty-beginner">热点</span> <span style="color: #999; font-size: 13px;">📖 InfoQ</span>
-
-Claude Code 创始人尝试用 AI 解决代码维护难题，但面临重重挑战。
-
-**来源：** [InfoQ](https://www.infoq.cn/article/1CCtH8w6FjaAp2PvQeQH)
 
 ---
 

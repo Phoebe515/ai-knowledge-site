@@ -20,11 +20,11 @@ hero:
 <script setup>
 import { ref, onMounted } from 'vue'
 
-const updateTime = ref('2027年01月01日 07:00')
+const updateTime = ref('2027年01月02日 07:00')
 const hotNews = ref([
-  { title: 'AI算出连专家都惊奇的数学题', desc: 'TechCrunch', date: '2027-01-01' },
-  { title: 'AI墓地：未成功项目与初创公司清单', desc: 'TechCrunch', date: '2027-01-01' },
-  { title: '2026年度最严重网络攻击盘点', desc: 'TechCrunch', date: '2027-01-01' }
+  { title: '如何掌控你的社交媒体信息流', desc: 'TechCrunch', date: '2027-01-02' },
+  { title: 'AI算出连专家都觉奇怪的数学题', desc: 'TechCrunch', date: '2027-01-02' },
+  { title: 'AI墓地：未成功项目与初创公司名录', desc: 'TechCrunch', date: '2027-01-02' }
 ])
 </script>
 
